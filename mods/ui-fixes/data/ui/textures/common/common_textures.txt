@@ -1,0 +1,6392 @@
+Texture
+{
+	name		"Black"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"white"
+	fileName	"ui\textures\common\white"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"NoData"
+	fileName	"ui\textures\common\nodata"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"hangar_noLicense"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"755 364 40 40"
+}
+
+Texture
+{
+	name		"cursor_def"
+	fileName	"ui\textures\cursor_ordinary"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"cursor_corner"
+	fileName	"ui\textures\cursor_corner"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"notificationsMask"
+	fileName	"ui\textures\mask_notice"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"listMask"
+	fileName	"ui\textures\mask_1"
+	blackBorder	1
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"ships_mask"
+	fileName	"ui\textures\mask_ship_tree"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"credits_mask_top"
+	fileName	"ui\textures\common\credits_masktop"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"credits_mask_bottom"
+	fileName	"ui\textures\common\credits_maskbottom"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"bomb"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"609 5 22 20"
+}
+
+Texture
+{
+	name		"capitan"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"637 6 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_icon"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"579 26 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_2"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"609 26 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_3"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"637 26 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_4"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"666 26 22 20"
+}
+
+Texture
+{
+	name		"lootSalvageChance_free_10"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"1041 497 406 80"
+}
+
+Texture
+{
+	name		"lootSalvageChance_gold_30"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"1052 541 406 80"
+}
+
+Texture
+{
+	name		"bonus_1"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"347 139 21 21"
+}
+
+Texture
+{
+	name		"tutorialResults_ico"
+	fileName	"ui\textures\interation_2\chars"
+	rect		"3 611 180 302"
+}
+
+Texture
+{
+	name		"hud_boss_icon_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"583 50 16 16"
+}
+
+Texture
+{
+	name		"hud_boss_sml_2"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"612 49 16 16"
+}
+
+Texture
+{
+	name		"hud_boss_sml_3"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"640 49 16 16"
+}
+
+Texture
+{
+	name		"hud_boss_sml_4"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"669 49 16 16"
+}
+
+Texture
+{
+	name		"param_weapon_crit_damage"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"782 350 13 13"
+}
+
+Texture
+{
+	name		"currency_tokenItem"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"378 203 10 10"
+}
+
+Texture
+{
+	name		"hud_police_icon"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"841 55 20 18"
+}
+
+Texture
+{
+	name		"loot"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"956 136 20 18"
+}
+
+Texture
+{
+	name		"aggressor"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"666 68 22 20"
+}
+
+Texture
+{
+	name		"criminal"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"637 68 22 20"
+}
+
+Texture
+{
+	name		"tokenItem_ico_5"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"422 634 40 40"
+}
+
+Texture
+{
+	name		"tokenItem_ico_6"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"464 634 40 40"
+}
+
+Texture
+{
+	name		"tokenItem_ico_7"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"506 634 40 40"
+}
+
+Texture
+{
+	name		"prestige_1"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"812 155 76 78"
+}
+
+Texture
+{
+	name		"prestige_2"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"891 154 76 78"
+}
+
+Texture
+{
+	name		"prestige_3"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"813 232 76 78"
+}
+
+Texture
+{
+	name		"prestige_4"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"890 234 76 78"
+}
+
+Texture
+{
+	name		"prestige_5"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"813 311 76 78"
+}
+
+Texture
+{
+	name		"prestige_6"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"890 309 76 78"
+}
+
+Texture
+{
+	name		"prestige_7"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"812 390 76 78"
+}
+
+Texture
+{
+	name		"prestige_8"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"890 392 76 78"
+}
+
+Texture
+{
+	name		"prestige_9"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"812 471 76 78"
+}
+
+Texture
+{
+	name		"prestige_10"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"890 476 76 78"
+}
+
+Texture
+{
+	name		"clan_flag"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"582 200 34 43"
+}
+
+Texture
+{
+	name		"expertise_x5"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"385 309 33 33"
+}
+
+Texture
+{
+	name		"expertise_x3"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"345 309 33 33"
+}
+
+Texture
+{
+	name		"synergy_up"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"636 200 42 42"
+}
+
+Texture
+{
+	name		"hud_police_icon_minimap"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"700 56 16 16"
+}
+
+Texture
+{
+	name		"loot_navi"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"682 56 16 16"
+}
+
+Texture
+{
+	name		"aggressor_navi"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"610 56 16 16"
+}
+
+Texture
+{
+	name		"criminal_navi"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"646 56 16 16"
+}
+
+Texture
+{
+	name		"hud_pirate_icon_minimap"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"628 56 16 16"
+}
+
+Texture
+{
+	name		"warpgate_navi"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"718 56 16 16"
+}
+
+Texture
+{
+	name		"hud_cargo_ship_icon_minimap"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"664 56 16 16"
+}
+
+Texture
+{
+	name		"unknow_navi"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"736 56 16 16"
+}
+
+Texture
+{
+	name		"warpgate"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"289 200 20 18"
+}
+
+Texture
+{
+	name		"loyalty_small_icon"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"596 825 19 13"
+}
+
+Texture
+{
+	name		"my_ship"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"672 90 16 16"
+}
+
+Texture
+{
+	name		"my_rocket"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"655 90 16 16"
+}
+
+Texture
+{
+	name		"clan_icon_default"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 104 32 32"
+}
+
+Texture
+{
+	name		"sinergy_free_ico"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"593 719 15 15"
+}
+
+Texture
+{
+	name		"secretDocs"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"580 70 20 18"
+}
+
+Texture
+{
+	name		"secretDocs_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"580 70 20 18"
+}
+
+Texture
+{
+	name		"civilian"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"610 68 22 20"
+}
+
+Texture
+{
+	name		"jericho_avanpost_icon"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"696 68 22 20"
+}
+
+Texture
+{
+	name		"jericho_avanpost_icon_minimap"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"989 74 16 16"
+}
+
+Texture
+{
+	name		"shopItemAction_NEW_ru"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"298 561 54 20"
+}
+
+Texture
+{
+	name		"shopItemAction_NEW_en"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"298 582 54 20"
+}
+
+Texture
+{
+	name		"shopItemAction_HOT_en"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"311 603 41 20"
+}
+
+Texture
+{
+	name		"shopItemAction_HOT_ru"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"311 624 41 20"
+}
+
+Texture
+{
+	name		"shopItemAction_SALE_en"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"300 669 52 20"
+}
+
+Texture
+{
+	name		"shopItemAction_SALE_ru"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"300 646 52 20"
+}
+
+Texture
+{
+	name		"nlo_1"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"799 111 20 18"
+}
+
+Texture
+{
+	name		"nlo_2"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"797 78 22 20"
+}
+
+Texture
+{
+	name		"nlo_1_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"819 190 16 16"
+}
+
+Texture
+{
+	name		"nlo_2_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"818 172 16 16"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"437 1721 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"524 1721 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"611 1721 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"696 1721 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"781 1721 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"222 2 20 20"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 2 20 20"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 2 20 20"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 2 20 20"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 2 20 20"
+}
+
+Texture
+{
+	name		"achv_SPACE_ACHIEVER_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"869 1721 85 84"
+}
+
+Texture
+{
+	name		"questIco"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"406 705 22 20"
+}
+
+Texture
+{
+	name		"questIco_auto"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"406 726 22 20"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"2 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_7"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"89 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MILITIA_SHIPS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"869 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MILITIA_SHIPS_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"2 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_MILITIA_SHIPS_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"89 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_MILEAGE_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"697 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_MILEAGE_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"782 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_MARAUDER_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"350 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_MARAUDER_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"437 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_BANDIT_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"611 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_BANDIT_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"697 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_BANDIT_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"782 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MILITIA_TURRETS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"176 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MILITIA_TURRETS_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"263 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MILITIA_TURRETS_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"350 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_TURRETS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"437 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_TURRETS_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"524 1807 85 84"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_SHIPS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"869 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_FREE_KILLS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"524 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_FREE_KILLS_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"611 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_JUMP_AROUND_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"176 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_JUMP_AROUND_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"263 1893 85 84"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 2 20 20"
+}
+
+Texture
+{
+	name		"achv_REPELLENT_small_7"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"222 24 20 20"
+}
+
+Texture
+{
+	name		"achv_MILITIA_TURRETS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 24 20 20"
+}
+
+Texture
+{
+	name		"achv_MILITIA_TURRETS_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 24 20 20"
+}
+
+Texture
+{
+	name		"achv_MILITIA_TURRETS_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 24 20 20"
+}
+
+Texture
+{
+	name		"achv_MILITIA_SHIPS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 46 20 20"
+}
+
+Texture
+{
+	name		"achv_MILITIA_SHIPS_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 46 20 20"
+}
+
+Texture
+{
+	name		"achv_MILITIA_SHIPS_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 46 20 20"
+}
+
+Texture
+{
+	name		"achv_MARAUDER_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 68 20 20"
+}
+
+Texture
+{
+	name		"achv_MARAUDER_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 68 20 20"
+}
+
+Texture
+{
+	name		"achv_JUMP_AROUND_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"222 68 20 20"
+}
+
+Texture
+{
+	name		"achv_JUMP_AROUND_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 68 20 20"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_SHIPS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"222 90 20 20"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_SHIPS_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 90 20 20"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_SHIPS_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 90 20 20"
+}
+
+Texture
+{
+	name		"achv_FREE_KILLS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 68 20 20"
+}
+
+Texture
+{
+	name		"achv_FREE_KILLS_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 68 20 20"
+}
+
+Texture
+{
+	name		"achv_BANDIT_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"222 46 20 20"
+}
+
+Texture
+{
+	name		"achv_BANDIT_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 46 20 20"
+}
+
+Texture
+{
+	name		"achv_BANDIT_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 46 20 20"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_TURRETS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 24 20 20"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_TURRETS_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 24 20 20"
+}
+
+Texture
+{
+	name		"achv_back"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"611 2 350 120"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_SHIPS_5"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"521 2 82 82"
+}
+
+Texture
+{
+	name		"achv_MAFIOSO_SHIPS_6"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"605 2 82 82"
+}
+
+Texture
+{
+	name		"achv_KD_TEACHER_small"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"24 244 20 20"
+}
+
+Texture
+{
+	name		"achv_TEACHING_WINS_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 3 82 82"
+}
+
+Texture
+{
+	name		"achv_TEACHING_RANKS_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"92 3 82 82"
+}
+
+Texture
+{
+	name		"achv_TEACHING_LIKES_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"178 3 82 82"
+}
+
+Texture
+{
+	name		"achv_TEACHING_META_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"520 86 82 82"
+}
+
+Texture
+{
+	name		"achv_TEACHING_RANKS_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 90 20 20"
+}
+
+Texture
+{
+	name		"achv_TEACHING_META_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 90 20 20"
+}
+
+Texture
+{
+	name		"achv_TEACHING_WINS_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 112 20 20"
+}
+
+Texture
+{
+	name		"achv_TEACHING_LIKES_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 90 20 20"
+}
+
+Texture
+{
+	name		"unlock_SECTOR_CAPTURE_ENABLE"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"623 411 30 30"
+}
+
+Texture
+{
+	name		"dlc_ico_Merc3"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"0 68 158 68"
+}
+
+Texture
+{
+	name		"dlc_ico_Merc1"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"0 136 158 68"
+}
+
+Texture
+{
+	name		"dlc_ico_Merc2"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"0 0 158 68"
+}
+
+Texture
+{
+	name		"dlc_ico_Pirate2"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"158 0 158 68"
+}
+
+Texture
+{
+	name		"dlc_ico_Pirate3"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"158 68 158 68"
+}
+
+Texture
+{
+	name		"dlc_ico_Pirate1"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"158 136 158 68"
+}
+
+Texture
+{
+	name		"achv_ALIENATED_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 3 82 82"
+}
+
+Texture
+{
+	name		"level_s1515_piratebay_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"0 -1 604 318"
+}
+
+Texture
+{
+	name		"level_s1347_geostation_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"0 317 604 318"
+}
+
+Texture
+{
+	name		"level_s1550_pve_bigship_building_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"0 633 604 318"
+}
+
+Texture
+{
+	name		"level_pve_jericho_base_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"604 -1 604 318"
+}
+
+Texture
+{
+	name		"level_s1550_pve_asteroid_building_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"604 317 604 318"
+}
+
+Texture
+{
+	name		"level_s1550_pve_capture_repairbase_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"604 633 604 318"
+}
+
+Texture
+{
+	name		"hud_cargo_ship_icon"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"682 234 22 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 87 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 171 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 255 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_4"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 339 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_5"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 423 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_6"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 507 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_7"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 591 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_8"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"348 675 83 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 87 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 171 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 255 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_4"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 339 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_5"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 423 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_6"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 508 82 81"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_7"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 591 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_8"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"5 675 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 87 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 171 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 255 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_4"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 339 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_5"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 423 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_6"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 508 82 81"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_7"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 591 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_8"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"91 675 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 87 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 171 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 255 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_4"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 339 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_5"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 423 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_6"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 508 82 81"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_7"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 591 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_8"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"177 675 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 87 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 171 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 255 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_4"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 339 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_5"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 423 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_6"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 507 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_7"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 591 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_8"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"263 675 82 82"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 134 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 156 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 178 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 200 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 222 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 244 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_7"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 266 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_1_small_8"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 288 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 134 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 156 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 178 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 200 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 222 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 244 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_7"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 266 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_2_small_8"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 288 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 134 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 156 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 178 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 200 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 222 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 244 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_7"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 266 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_3_small_8"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 288 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 134 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 156 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 178 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 200 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 222 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 244 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_7"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 266 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_4_small_8"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 288 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 134 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 156 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 178 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 200 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 222 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 244 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_7"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 266 20 20"
+}
+
+Texture
+{
+	name		"achv_MEDALS_GROUP_5_small_8"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 288 20 20"
+}
+
+Texture
+{
+	name		"achievementsCategory_OPENWORLD"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"861 54 17 17"
+}
+
+Texture
+{
+	name		"achievementsCategory_MEDAL"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"839 139 16 16"
+}
+
+Texture
+{
+	name		"soc_fb_ico"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"511 346 22 22"
+}
+
+Texture
+{
+	name		"soc_vk_ico"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"511 370 22 22"
+}
+
+Texture
+{
+	name		"bomb_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"711 108 22 20"
+}
+
+Texture
+{
+	name		"capitan_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"757 150 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_2_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"711 129 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_3_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"757 108 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_icon_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"734 108 22 20"
+}
+
+Texture
+{
+	name		"hud_boss_4_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"757 129 22 20"
+}
+
+Texture
+{
+	name		"nlo_2_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"789 178 22 20"
+}
+
+Texture
+{
+	name		"criminal_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"711 150 22 20"
+}
+
+Texture
+{
+	name		"aggressor_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"734 129 22 20"
+}
+
+Texture
+{
+	name		"jericho_avanpost_icon_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"734 150 22 20"
+}
+
+Texture
+{
+	name		"hud_cargo_ship_icon_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"728 234 22 20"
+}
+
+Texture
+{
+	name		"warpgate_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 172 20 18"
+}
+
+Texture
+{
+	name		"level_pve_frozen_station_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"0 949 604 318"
+}
+
+Texture
+{
+	name		"module_Capture_Speed_Mod_ico"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"129 2 40 40"
+}
+
+Texture
+{
+	name		"Tutorial_Arrow_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"755 195 16 16"
+}
+
+Texture
+{
+	name		"alien_megabomb_icon"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 212 22 20"
+}
+
+Texture
+{
+	name		"alien_megabomb_icon_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 212 22 20"
+}
+
+Texture
+{
+	name		"achv_RAID_1_WIN_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"435 2 83 82"
+}
+
+Texture
+{
+	name		"achv_RAID_1_HARD_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"435 86 83 82"
+}
+
+Texture
+{
+	name		"achv_RAID_1_IMMORTAL_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"435 170 83 82"
+}
+
+Texture
+{
+	name		"achv_EFF_RATING_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"434 255 83 82"
+}
+
+Texture
+{
+	name		"achv_EFF_RATING_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"434 339 83 82"
+}
+
+Texture
+{
+	name		"achv_EFF_RATING_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"434 423 83 82"
+}
+
+Texture
+{
+	name		"achv_EFF_RATING_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 112 20 20"
+}
+
+Texture
+{
+	name		"achv_EFF_RATING_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 112 20 20"
+}
+
+Texture
+{
+	name		"achv_EFF_RATING_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 112 20 20"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_Accelerator_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"120 119 61 60"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideRocketTurret_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"68 118 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideRocketTurret_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"68 118 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideRocketTurret_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"68 118 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideRocketTurret_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"68 118 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ThermalRocketTurret_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"968 63 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ThermalRocketTurret_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"968 63 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ThermalRocketTurret_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"968 63 50 50"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideTurret_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"9 112 56 56"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideTurret_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"9 112 56 56"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideTurret_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"9 112 56 56"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_SideTurret_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"9 112 56 56"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_CritAura_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"7 164 61 56"
+}
+
+Texture
+{
+	name		"clanship_slot_additional_1_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"397 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_slot_additional_2_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"397 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_slot_turret_1_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"260 52 40 40"
+}
+
+Texture
+{
+	name		"clanship_slot_turret_2_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"260 52 40 40"
+}
+
+Texture
+{
+	name		"clanship_slot_turret_3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"260 52 40 40"
+}
+
+Texture
+{
+	name		"clanship_slot_turret_4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"260 52 40 40"
+}
+
+Texture
+{
+	name		"hud_kiber_icon"
+	fileName	"ui\textures\interation_2\textures_s2\hud"
+	rect		"5 4 22 20"
+}
+
+Texture
+{
+	name		"hud_kiber_icon_minimap"
+	fileName	"ui\textures\interation_2\textures_s2\hud"
+	rect		"5 4 22 20"
+}
+
+Texture
+{
+	name		"clanship_ico_EmpireDesign"
+	fileName	"ui\textures\interation_2\textures_s2\dreadnought_build"
+	rect		"0 0 230 174"
+}
+
+Texture
+{
+	name		"clanship_ico_JerichoDesign"
+	fileName	"ui\textures\interation_2\textures_s2\dreadnought_build"
+	rect		"230 0 230 174"
+}
+
+Texture
+{
+	name		"clanship_ico_FederationDesign"
+	fileName	"ui\textures\interation_2\textures_s2\dreadnought_build"
+	rect		"460 0 230 174"
+}
+
+Texture
+{
+	name		"achv_CONQUEROR_S2_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"520 170 83 82"
+}
+
+Texture
+{
+	name		"achv_INFLUENCE_S2_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"520 255 83 82"
+}
+
+Texture
+{
+	name		"achv_CONQUEROR_S2_TOP_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"520 339 83 82"
+}
+
+Texture
+{
+	name		"achv_INFLUENCE_S2_TOP_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"520 423 83 82"
+}
+
+Texture
+{
+	name		"achv_CHALLENGER_S2_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"434 507 83 82"
+}
+
+Texture
+{
+	name		"CS_C"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"495 330 22 20"
+}
+
+Texture
+{
+	name		"CS_B"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"474 329 22 20"
+}
+
+Texture
+{
+	name		"CS_A"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"452 329 22 20"
+}
+
+Texture
+{
+	name		"CS_C_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"495 330 22 20"
+}
+
+Texture
+{
+	name		"CS_B_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"474 329 22 20"
+}
+
+Texture
+{
+	name		"CS_A_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"452 329 22 20"
+}
+
+Texture
+{
+	name		"achv_CRUSHING_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"519 507 83 82"
+}
+
+Texture
+{
+	name		"ClanShip_Accelerator"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"139 85 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_CritAura"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"151 85 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Torpedo"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"139 97 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Bomb"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"151 97 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Bomb_minimap"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"151 97 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Marinos"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"139 109 10 10"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldGeneratorA_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"261 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldGeneratorA_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"261 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldGeneratorA_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"261 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldGenerator_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldGenerator_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldGenerator_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldMultiphased_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldMultiphased_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldMultiphased_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldHard_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldHard_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ShieldHard_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldGenerator_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldGenerator_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldGenerator_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldMultiphased_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldMultiphased_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldMultiphased_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldHard_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldHard_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_FedShieldHard_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldGenerator_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldGenerator_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldGenerator_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldMultiphased_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldMultiphased_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldMultiphased_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldHard_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldHard_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_JerShieldHard_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_TurretPowerB_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"304 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ArmorPenetration_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"131 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ArmorPenetration_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"131 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_ArmorPenetration_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"131 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_CannonControl_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"131 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_CannonControl_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"131 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_CannonControl_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"131 221 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_TicketTowerC_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"349 4 40 40"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_Angar_t3_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"64 220 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_Angar_t4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"64 220 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_Angar_t5_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"64 220 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_BombDispenser_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"186 122 54 54"
+}
+
+Texture
+{
+	name		"clanship_part_ClanShip_TorpedoSource_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"195 217 59 59"
+}
+
+Texture
+{
+	name		"achv_CS_BUILDER_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"434 591 83 82"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVP_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 2 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVP_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 24 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVP_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 46 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVP_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 68 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVP_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 90 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVE_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 2 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVE_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 24 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVE_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 46 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVE_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 68 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_PVE_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 90 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_OW_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 2 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_OW_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 24 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_OW_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 46 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_OW_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 68 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_OW_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 90 20 20"
+}
+
+Texture
+{
+	name		"achv_SUMMER_META_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 112 20 20"
+}
+
+Texture
+{
+	name		"mapBg_1_1"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_1"
+	rect		"255 0 1663 880"
+}
+
+Texture
+{
+	name		"mapBg_1_2"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_2"
+	rect		"0 0 1663 880"
+}
+
+Texture
+{
+	name		"mapBg_2_1"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_3"
+	rect		"257 0 1663 880"
+}
+
+Texture
+{
+	name		"mapBg_2_2"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_4"
+	rect		"0 0 1663 880"
+}
+
+Texture
+{
+	name		"mapBg_1_1_v2"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_1_v2"
+	rect		"0 0 1664 880"
+}
+
+Texture
+{
+	name		"mapBg_1_2_v2"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_2_v2"
+	rect		"0 0 1664 880"
+}
+
+Texture
+{
+	name		"mapBg_2_1_v2"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_3_v2"
+	rect		"0 0 1664 880"
+}
+
+Texture
+{
+	name		"mapBg_2_2_v2"
+	fileName	"ui\textures\interation_2\big_galaxy_map\galaxy_map_test_4_v2"
+	rect		"0 0 1664 880"
+}
+
+Texture
+{
+	name		"lock"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"507 537 14 18"
+}
+
+Texture
+{
+	name		"gameplayChoice_BRAWL"
+	fileName	"ui\textures\sc\brawl_grinder"
+	rect		"0 0 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_CUSTOM_GAME"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"121 277 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_OPEN_WORLD_MAP"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"242 277 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_RAID_pve_raid"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"363 277 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_TOURNAMENT"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"484 277 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVE_MISSION"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"605 277 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_CUSTOM_GAME_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"121 404 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_BRAWL_gray"
+	fileName	"ui\textures\sc\brawl_grinder"
+	rect		"120 0 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_OPEN_WORLD_MAP_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"242 404 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_RAID_pve_raid_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"363 404 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_TOURNAMENT_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"484 404 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVE_MISSION_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"605 404 120 126"
+}
+
+Texture
+{
+	name		"bonus_x2"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"988 5 32 32"
+}
+
+Texture
+{
+	name		"bonus_x3"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"988 40 32 32"
+}
+
+Texture
+{
+	name		"bonus_x5"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"988 75 32 32"
+}
+
+Texture
+{
+	name		"bonus_pve"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"989 110 32 32"
+}
+
+Texture
+{
+	name		"bonus_raid"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"989 178 32 32"
+}
+
+Texture
+{
+	name		"bonus_quest_yellow"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"989 212 32 32"
+}
+
+Texture
+{
+	name		"bonus_quest_blue"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"989 144 32 32"
+}
+
+Texture
+{
+	name		"boss_rocket"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"957 5 20 20"
+}
+
+Texture
+{
+	name		"boss_sniper"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"980 5 20 20"
+}
+
+Texture
+{
+	name		"boss_station"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"1001 5 20 20"
+}
+
+Texture
+{
+	name		"boss_karatel"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"935 5 20 20"
+}
+
+Texture
+{
+	name		"boss_karatel_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"943 373 16 16"
+}
+
+Texture
+{
+	name		"boss_sniper_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"980 373 16 16"
+}
+
+Texture
+{
+	name		"boss_station_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"999 373 16 16"
+}
+
+Texture
+{
+	name		"boss_rocket_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"961 373 16 16"
+}
+
+Texture
+{
+	name		"tutorial_START"
+	fileName	"ui\textures\interation_2\tutorial"
+	rect		"0 0 575 542"
+}
+
+Texture
+{
+	name		"tutorial_LOSE"
+	fileName	"ui\textures\interation_2\tutorial"
+	rect		"575 0 575 542"
+}
+
+Texture
+{
+	name		"tutorial_WIN"
+	fileName	"ui\textures\interation_2\tutorial"
+	rect		"1150 0 575 542"
+}
+
+Texture
+{
+	name		"level_pve_wave_nalnifan_gate_lumen_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"0 1270 604 318"
+}
+
+Texture
+{
+	name		"level_pve_wave_planet_war_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"0 1270 604 318"
+}
+
+Texture
+{
+	name		"gameplayChoice_RAID_pve_raid_waterharvest"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"363 530 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_RAID_pve_raid_waterharvest_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"485 531 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_RANDOM_BFS_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"121 555 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_RANDOM_BFS"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"0 555 120 126"
+}
+
+Texture
+{
+	name		"eventAgent"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"751 234 22 20"
+}
+
+Texture
+{
+	name		"eventAgent_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"751 256 22 20"
+}
+
+Texture
+{
+	name		"questIco_w"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"406 705 22 20"
+}
+
+Texture
+{
+	name		"questIco_auto_w"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"406 726 22 20"
+}
+
+Texture
+{
+	name		"loot_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"728 234 22 20"
+}
+
+Texture
+{
+	name		"hud_kiber_icon_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"757 108 22 20"
+}
+
+Texture
+{
+	name		"boss_karatel_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"935 5 20 20"
+}
+
+Texture
+{
+	name		"boss_sniper_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"980 5 20 20"
+}
+
+Texture
+{
+	name		"boss_rocket_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"957 5 20 20"
+}
+
+Texture
+{
+	name		"secretDocs_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"580 70 20 18"
+}
+
+Texture
+{
+	name		"boss_station_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"1001 5 20 20"
+}
+
+Texture
+{
+	name		"hud_pirate_icon"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"609 26 22 20"
+}
+
+Texture
+{
+	name		"hud_pirate_icon_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"711 129 22 20"
+}
+
+Texture
+{
+	name		"ClanShip_CritAura_w"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"151 85 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Bomb_w"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"151 97 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Marinos_w"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"139 109 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Accelerator_w"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"139 85 10 10"
+}
+
+Texture
+{
+	name		"ClanShip_Torpedo_w"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"139 97 10 10"
+}
+
+Texture
+{
+	name		"CS_A_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"452 329 22 20"
+}
+
+Texture
+{
+	name		"CS_B_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"474 329 22 20"
+}
+
+Texture
+{
+	name		"CS_C_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"495 330 22 20"
+}
+
+Texture
+{
+	name		"alien_megabomb_icon_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 212 22 20"
+}
+
+Texture
+{
+	name		"hud_police_icon_w"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"841 55 20 18"
+}
+
+Texture
+{
+	name		"gameplayChoice_ARENA"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"729 314 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_ARENA_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"849 314 120 126"
+}
+
+Texture
+{
+	name		"ow_Ore_Neodium_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"295 145 40 40"
+}
+
+Texture
+{
+	name		"ship_part_Race2_L_T5_Francisca_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"295 61 40 40"
+}
+
+Texture
+{
+	name		"Neodium_plate_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"337 103 40 40"
+}
+
+Texture
+{
+	name		"ship_part_craft_destr_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"337 145 40 40"
+}
+
+Texture
+{
+	name		"achv_NY_META_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"434 675 83 82"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_3_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"520 675 83 82"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_4_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 112 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_2_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 112 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_1_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 112 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_6_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 134 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_5_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 134 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_QUEST_3_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 134 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_META_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 156 20 20"
+}
+
+Texture
+{
+	name		"achv_NY_COLD_BLOOD_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 156 20 20"
+}
+
+Texture
+{
+	name		"shipBonus_VISION"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENERGY_REGEN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENERGY_MAX"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_CRIT_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_DAMAGE_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_CRIT_DAMAGE_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_RAILGUN_BOOST_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PLASMA_BOOST_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_HEAT_ADD_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_HEAT_SUB"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_HULL_RESIST_EMP_THERM_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_HEAT_SUB_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_GUARD_RANGE_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_GUARD_ENERGY_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ROCKET_COOLDOWN_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SPEED_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ECM_RANGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ECM_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_BOOST_ENERGY_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENGINEER_ENERGY_V2"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENGINEER_PARAM_V2"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_HULL_RESIST_THERMAL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_HULL_RESIST_EMP"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_HULL_RESIST_KINETIC"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SHIELD_RESIST_THERMAL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SHIELD_RESIST_EMP"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SHIELD_RESIST_KINETIC"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ROTATION_SPEED"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_STRAFE_SPEED"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SPEED"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_BOOST_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_HEAT_ADD"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_RAILGUN_BOOST_"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PLASMA_BOOST_"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_DAMAGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_CRIT"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_CRIT_DAMAGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SHIELD_RESIST_ALL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_HULL_RESIST_ALL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_HP_ALL_"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SCOUT_PARAM"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SCOUT_RANGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SCOUT_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_RECON_PARAM"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_RECON_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_RECON_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_TACKLER_PARAM"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_TACKLER_RANGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_TACKLER_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_COMMAND_PARAM"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_COMMAND_RANGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_COMMAND_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENGINEER_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENGINEER_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ENGINEER_PARAM"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_OVERSEER_PARAM"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_OVERSEER_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_OVERSEER_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_COMMAND_GRNT_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_COMMAND_GRNT_8"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ATTACK_COOLDOWN_W"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ATTACK_BOOST_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SNIPER_ENERGY_PRJCT"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SNIPER_RESIST_THERMAL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_RAILGUN_BOOST"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PLASMA_BOOST"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_TACKLER_SPEED"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_PRIMARY_CRIT_8"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_GUARD_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_GUARD_ENERGY"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_GUARD_RANGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"map_da_deathstar"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"704 50 88 49"
+}
+
+Texture
+{
+	name		"advertisement_1"
+	fileName	"ui\textures\interation_2\galaxy_map"
+	rect		"1 0 104 104"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVP"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"423 187 300 84"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVP_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"730 576 300 84"
+}
+
+Texture
+{
+	name		"ow_Lezortium_ore_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"3 326 40 40"
+}
+
+Texture
+{
+	name		"ship_part_craft_destr4_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"44 326 40 40"
+}
+
+Texture
+{
+	name		"Lezortium_plate_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"86 326 40 40"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_ALIVE_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"1 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"88 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"175 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"261 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"349 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_5"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"436 1978 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_6"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"522 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"609 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"696 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"782 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"868 1979 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"1 2064 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"87 2063 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"174 2063 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"261 2063 85 84"
+}
+
+Texture
+{
+	name		"achv_SHIPS_HUGE_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"348 2063 85 84"
+}
+
+Texture
+{
+	name		"achv_SHIPS_HUGE_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"436 2063 85 84"
+}
+
+Texture
+{
+	name		"achv_SHIPS_HUGE_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"523 2063 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"608 2064 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"695 2064 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"780 2064 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_4"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"866 2064 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"262 2149 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"348 2149 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"436 2149 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_RAID_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"175 2149 85 84"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 200 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 222 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 244 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 266 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_small_6"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 288 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 178 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 200 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 222 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_WINS_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 244 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 266 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 288 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 310 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILL_DESTROYER_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"376 332 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 222 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 245 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 266 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_DAMAGE_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 288 20 20"
+}
+
+Texture
+{
+	name		"achv_SHIPS_HUGE_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 156 20 20"
+}
+
+Texture
+{
+	name		"achv_SHIPS_HUGE_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 178 20 20"
+}
+
+Texture
+{
+	name		"achv_SHIPS_HUGE_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"398 200 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"244 310 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_small_2"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"266 310 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_small_3"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"288 310 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_small_4"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"310 310 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_SYNERGETIC_small_5"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"332 310 20 20"
+}
+
+Texture
+{
+	name		"achv_DESTROYER_KILLS_small_1"
+	fileName	"ui\textures\interation_2\mini_achiv"
+	rect		"354 178 20 20"
+}
+
+Texture
+{
+	name		"achv_LEAGUE_1PLACE_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"437 2234 85 84"
+}
+
+Texture
+{
+	name		"achv_LEAGUE_2PLACE_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"524 2234 85 84"
+}
+
+Texture
+{
+	name		"achv_LEAGUE_3PLACE_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"609 2233 85 84"
+}
+
+Texture
+{
+	name		"achv_LEAGUE_TOPN_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"696 2234 85 84"
+}
+
+Texture
+{
+	name		"achv_LEAGUE_PLAYED_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"782 2234 85 84"
+}
+
+Texture
+{
+	name		"bundlesMask"
+	fileName	"ui\textures\mask_v"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"itemtractor_beam"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"969 189 40 40"
+}
+
+Texture
+{
+	name		"itemstream_shield"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"970 230 40 39"
+}
+
+Texture
+{
+	name		"itemrestore_ions"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"970 271 40 39"
+}
+
+Texture
+{
+	name		"itemdouble_shield"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"970 320 40 39"
+}
+
+Texture
+{
+	name		"itemcritical_hit"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"970 366 40 39"
+}
+
+Texture
+{
+	name		"itemdraw_gun"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"967 404 40 39"
+}
+
+Texture
+{
+	name		"itemcinetic_railgun"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"969 446 40 39"
+}
+
+Texture
+{
+	name		"CritChance"
+	fileName	"ui\textures\interation_2\item_icon"
+	rect		"970 366 40 39"
+}
+
+Texture
+{
+	name		"Aliens_ship_part_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"420 145 40 40"
+}
+
+Texture
+{
+	name		"summer_event_2016_1"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"541 1 60 60"
+}
+
+Texture
+{
+	name		"summer_event_2016_2"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"603 1 60 60"
+}
+
+Texture
+{
+	name		"gameplayChoice_ARENA_major"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"605 531 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_ARENA_gray_major"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"242 555 120 126"
+}
+
+Texture
+{
+	name		"summer_event_2016_3"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"663 1 60 60"
+}
+
+Texture
+{
+	name		"summer_event_2016_5"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"723 1 60 60"
+}
+
+Texture
+{
+	name		"summer_event_2016_4"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"782 1 60 60"
+}
+
+Texture
+{
+	name		"summer_event_2016_6"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"542 62 60 60"
+}
+
+Texture
+{
+	name		"noActiveModule"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"129 326 40 40"
+}
+
+Texture
+{
+	name		"SmallCabine_cabin"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"461 143 42 42"
+}
+
+Texture
+{
+	name		"MediumCabine_cabin"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"2 1 42 42"
+}
+
+Texture
+{
+	name		"done"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"543 275 20 20"
+}
+
+Texture
+{
+	name		"not_done"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"543 295 20 20"
+}
+
+Texture
+{
+	name		"race1_l_t4_pu_hull_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"128 367 40 40"
+}
+
+Texture
+{
+	name		"race1_l_t4_pu_cpu_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"170 367 40 40"
+}
+
+Texture
+{
+	name		"race1_l_t4_pu_activator_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"212 367 40 40"
+}
+
+Texture
+{
+	name		"race2_m_t4_pu_hull_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"253 356 40 40"
+}
+
+Texture
+{
+	name		"race2_m_t4_pu_cpu_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"295 356 40 40"
+}
+
+Texture
+{
+	name		"race2_m_t4_pu_activator_ico"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"337 356 40 40"
+}
+
+Texture
+{
+	name		"arrow_up"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"3 286 24 24"
+}
+
+Texture
+{
+	name		"arrow_down"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"27 286 24 24"
+}
+
+Texture
+{
+	name		"ecm_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"682 171 22 20"
+}
+
+Texture
+{
+	name		"recon_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"660 171 21 20"
+}
+
+Texture
+{
+	name		"covert_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 234 22 20"
+}
+
+Texture
+{
+	name		"gunship_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 255 22 20"
+}
+
+Texture
+{
+	name		"command_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"683 192 22 20"
+}
+
+Texture
+{
+	name		"tackler_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"660 192 22 20"
+}
+
+Texture
+{
+	name		"long_range_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"682 255 22 20"
+}
+
+Texture
+{
+	name		"guard_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"682 213 22 20"
+}
+
+Texture
+{
+	name		"engineering_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 213 22 20"
+}
+
+Texture
+{
+	name		"supressor_ico"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"774 255 22 20"
+}
+
+Texture
+{
+	name		"ecm_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"728 171 22 20"
+}
+
+Texture
+{
+	name		"recon_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"705 171 22 20"
+}
+
+Texture
+{
+	name		"covert_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"705 234 22 20"
+}
+
+Texture
+{
+	name		"gunship_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"705 255 22 20"
+}
+
+Texture
+{
+	name		"command_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"728 192 22 20"
+}
+
+Texture
+{
+	name		"tackler_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"705 192 22 20"
+}
+
+Texture
+{
+	name		"long_range_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"728 255 22 20"
+}
+
+Texture
+{
+	name		"guard_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"728 213 22 20"
+}
+
+Texture
+{
+	name		"engineering_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"705 213 22 20"
+}
+
+Texture
+{
+	name		"supressor_ico_w"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"774 235 22 20"
+}
+
+Texture
+{
+	name		"frame_chat_lt"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_lb"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_rt"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_rb"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_l"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_t"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_r"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_b"
+	fileName	"ui\textures\common\black"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"frame_chat_bg"
+	fileName	"ui\textures\common\white"
+	rect		"0 0 0 0"
+}
+
+Texture
+{
+	name		"ques_gate_ico_w"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"552 602 22 20"
+}
+
+Texture
+{
+	name		"ques_gate_ico"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"552 602 22 20"
+}
+
+Texture
+{
+	name		"Ufo_L_GUARD_big"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"7 0 450 320"
+}
+
+Texture
+{
+	name		"AlienCorpse_ico"
+	fileName	"ui\textures\interation_2\textures_s2\ship_icon"
+	rect		"1973 69 70 70"
+}
+
+Texture
+{
+	name		"AlienCorpse_Craft"
+	fileName	"ui\textures\interation_2\textures_s2\ship_icon"
+	rect		"246 355 120 120"
+}
+
+Texture
+{
+	name		"AlienPizzaSlice_Craft"
+	fileName	"ui\textures\interation_2\textures_s2\ship_icon"
+	rect		"1853 11 120 120"
+}
+
+Texture
+{
+	name		"AlienPizzaSlice_ico"
+	fileName	"ui\textures\interation_2\textures_s2\ship_icon"
+	rect		"1974 -1 70 70"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVP_1"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"422 65 318 54"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVE_RANDOM_1"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"422 5 318 54"
+}
+
+Texture
+{
+	name		"gameplayChoice_COOP_VS_AI_1"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"422 125 318 54"
+}
+
+Texture
+{
+	name		"system_star_red"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"182 0 60 60"
+}
+
+Texture
+{
+	name		"system_star_blue"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"2 -1 60 60"
+}
+
+Texture
+{
+	name		"system_star_yellow"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"122 -2 60 60"
+}
+
+Texture
+{
+	name		"system_star_green"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"61 0 60 60"
+}
+
+Texture
+{
+	name		"system_star_red_disabled"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"182 60 60 60"
+}
+
+Texture
+{
+	name		"system_star_yellow_disabled"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"122 60 60 60"
+}
+
+Texture
+{
+	name		"system_star_green_disabled"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"61 60 60 60"
+}
+
+Texture
+{
+	name		"system_star_blue_disabled"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"1 60 60 60"
+}
+
+Texture
+{
+	name		"completed_ico"
+	fileName	"ui\textures\interation_2\ui_text_6"
+	rect		"571 7 22 21"
+}
+
+Texture
+{
+	name		"system_star_orange_disabled"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"61 115 60 60"
+}
+
+Texture
+{
+	name		"system_star_orange"
+	fileName	"ui\textures\ico\star_sistems\star_mini_ico"
+	rect		"1 115 60 60"
+}
+
+Texture
+{
+	name		"level_pve_desttown_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"605 1267 603 317"
+}
+
+Texture
+{
+	name		"shipRoles_ENGINEER_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 213 22 20"
+}
+
+Texture
+{
+	name		"shipRoles_GUARD_minimap"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"664 38 16 16"
+}
+
+Texture
+{
+	name		"shipRoles_RECON_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 234 22 20"
+}
+
+Texture
+{
+	name		"shipRoles_ECM_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"682 171 22 20"
+}
+
+Texture
+{
+	name		"shipRoles_COMMAND_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"683 192 21 20"
+}
+
+Texture
+{
+	name		"shipRoles_TACKLER_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 192 22 20"
+}
+
+Texture
+{
+	name		"shipRoles_ATTACK_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"659 255 22 20"
+}
+
+Texture
+{
+	name		"shipRoles_SCOUT_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"660 171 21 20"
+}
+
+Texture
+{
+	name		"shipRoles_SNIPER_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"682 255 22 20"
+}
+
+Texture
+{
+	name		"race1_s_t5_herald_activator_ico"
+	fileName	"ui\textures\interation_2\textures_s2\ship_icon"
+	rect		"1853 124 120 120"
+}
+
+Texture
+{
+	name		"talentSet_0"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"0 0 206 134"
+}
+
+Texture
+{
+	name		"talentSet_2"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"0 134 206 134"
+}
+
+Texture
+{
+	name		"talentSet_3"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"206 134 206 134"
+}
+
+Texture
+{
+	name		"talentSet_1"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"206 0 206 134"
+}
+
+Texture
+{
+	name		"level_pve_transit_emp_rock_frontier_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"1216 4 604 318"
+}
+
+Texture
+{
+	name		"pve_resource_ico"
+	fileName	"ui\textures\interation_2\achiv_icon"
+	rect		"4 431 70 70"
+}
+
+Texture
+{
+	name		"buff_UnlimPveDamage"
+	fileName	"ui\textures\interation_2\achiv_icon"
+	rect		"77 431 70 70"
+}
+
+Texture
+{
+	name		"unlimPveBuff_2"
+	fileName	"ui\textures\interation_2\achiv_icon"
+	rect		"147 431 70 70"
+}
+
+Texture
+{
+	name		"unlimPveBuff_1"
+	fileName	"ui\textures\interation_2\achiv_icon"
+	rect		"77 431 70 70"
+}
+
+Texture
+{
+	name		"gameplayChoice_RANDOM"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"309 688 300 84"
+}
+
+Texture
+{
+	name		"map_dreadnoughtbattle_map_01"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"440 295 88 49"
+}
+
+Texture
+{
+	name		"map_dreadnoughtbattle_map_02"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"704 99 88 49"
+}
+
+Texture
+{
+	name		"map_dreadnoughtbattle_map_03"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"352 347 88 49"
+}
+
+Texture
+{
+	name		"map_dreadnoughtbattle_map_04"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"528 1 88 49"
+}
+
+Texture
+{
+	name		"map_dreadnoughtbattle_map_05"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"440 50 88 49"
+}
+
+Texture
+{
+	name		"map_dreadnoughtbattle_map_06"
+	fileName	"ui\textures\interation_2\maps_brief"
+	rect		"440 344 88 49"
+}
+
+Texture
+{
+	name		"clanship_ico_small_EmpireDesign"
+	fileName	"ui\textures\interation_2\textures_s2\dreadnought_build"
+	rect		"0 182 200 52"
+}
+
+Texture
+{
+	name		"clanship_ico_small_JerichoDesign"
+	fileName	"ui\textures\interation_2\textures_s2\dreadnought_build"
+	rect		"202 183 200 52"
+}
+
+Texture
+{
+	name		"clanship_ico_small_FederationDesign"
+	fileName	"ui\textures\interation_2\textures_s2\dreadnought_build"
+	rect		"403 183 200 52"
+}
+
+Texture
+{
+	name		"gameplayChoice_RAID_s8256_pve_raid_planetoid"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"730 443 120 127"
+}
+
+Texture
+{
+	name		"gameplayChoice_RAID_s8256_pve_raid_planetoid_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"856 443 120 127"
+}
+
+Texture
+{
+	name		"level_s8256_pve_raid_planetoid_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"1216 4 604 319"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVE_MISSIONS"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"605 277 120 126"
+}
+
+Texture
+{
+	name		"gameplayChoice_PVE_MISSIONS_gray"
+	fileName	"ui\textures\interation_2\brigade"
+	rect		"605 404 120 126"
+}
+
+Texture
+{
+	name		"level_pve_temple_of_last_hope_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"1216 322 604 319"
+}
+
+Texture
+{
+	name		"map_pve.pve_temple_of_last_hope"
+	fileName	"ui\textures\interation_2\maps_brief_2"
+	rect		"713 357 88 50"
+}
+
+Texture
+{
+	name		"achv_WAVE_PVE_MAX_WAVE_1_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"947 3 83 83"
+}
+
+Texture
+{
+	name		"achv_WAVE_PVE_MAX_WAVE_2_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"947 86 84 83"
+}
+
+Texture
+{
+	name		"achv_WAVE_PVE_MAX_WAVE_3_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"947 170 83 83"
+}
+
+Texture
+{
+	name		"achv_WAVE_PVE_MAX_WAVE_4_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"947 255 83 83"
+}
+
+Texture
+{
+	name		"achv_WAVE_PVE_MAX_WAVE_5_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"947 340 83 83"
+}
+
+Texture
+{
+	name		"achievementsCategory_WAVE_PVE"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"839 139 16 16"
+}
+
+Texture
+{
+	name		"equipSlot_WEAPON_big"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"656 66 86 52"
+}
+
+Texture
+{
+	name		"questIco_w_1"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"412 705 10 20"
+}
+
+Texture
+{
+	name		"questIco_auto_w_1"
+	fileName	"ui\textures\interation_2\hangar"
+	rect		"412 726 10 20"
+}
+
+Texture
+{
+	name		"autogenAffix_COMMON"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"774 68 10 10"
+}
+
+Texture
+{
+	name		"autogenAffix_SPECIAL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"760 68 10 10"
+}
+
+Texture
+{
+	name		"autogenAffix_BALANCED"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"747 68 10 10"
+}
+
+Texture
+{
+	name		"achv_ATDM_KILLS_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"695 2148 85 84"
+}
+
+Texture
+{
+	name		"achv_ATDM_KILLS_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"781 2148 85 84"
+}
+
+Texture
+{
+	name		"achv_ATDM_KILLS_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"869 2148 85 84"
+}
+
+Texture
+{
+	name		"achv_ATDM_KILLS_small_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"696 2148 85 84"
+}
+
+Texture
+{
+	name		"achv_ATDM_KILLS_small_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"781 2148 85 84"
+}
+
+Texture
+{
+	name		"achv_ATDM_KILLS_small_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"869 2147 85 84"
+}
+
+Texture
+{
+	name		"shipBonus_COMMAND_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_SNIPER_COOLDOWN"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"achv_AUTOGEN_DM_KILLS_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"946 424 83 83"
+}
+
+Texture
+{
+	name		"achv_AUTOGEN_DM_KILLS_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"946 506 83 83"
+}
+
+Texture
+{
+	name		"achv_AUTOGEN_DM_KILLS_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"946 590 83 83"
+}
+
+Texture
+{
+	name		"achv_AUTOGEN_DM_KILLS_small_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"946 423 83 83"
+}
+
+Texture
+{
+	name		"achv_AUTOGEN_DM_KILLS_small_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"947 505 83 83"
+}
+
+Texture
+{
+	name		"achv_AUTOGEN_DM_KILLS_small_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"946 590 83 83"
+}
+
+Texture
+{
+	name		"achv_THREE_TEAMS_DM_WIN_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1033 85 83 83"
+}
+
+Texture
+{
+	name		"achv_THREE_TEAMS_DM_WIN_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1033 2 83 83"
+}
+
+Texture
+{
+	name		"achv_THREE_TEAMS_DM_WIN_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1033 170 83 83"
+}
+
+Texture
+{
+	name		"achv_THREE_TEAMS_DM_WIN_small_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1033 2 83 83"
+}
+
+Texture
+{
+	name		"achv_THREE_TEAMS_DM_WIN_small_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1033 85 83 83"
+}
+
+Texture
+{
+	name		"achv_THREE_TEAMS_DM_WIN_small_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1031 168 83 83"
+}
+
+Texture
+{
+	name		"three_teams_dm_kills_icon"
+	fileName	"ui\textures\interation_2\achiv_icon"
+	rect		"309 2 16 16"
+}
+
+Texture
+{
+	name		"karma_PIRATE"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"609 26 22 20"
+}
+
+Texture
+{
+	name		"achv_APRIL_CTRL_CAPTURE_VP_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"868 2234 85 84"
+}
+
+Texture
+{
+	name		"achv_APRIL_CTRL_CAPTURE_VP_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"867 2321 85 84"
+}
+
+Texture
+{
+	name		"achv_APRIL_CTRL_CAPTURE_VP_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"867 2407 85 84"
+}
+
+Texture
+{
+	name		"achv_APRIL_CTRL_CAPTURE_VP_small_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"868 2234 85 84"
+}
+
+Texture
+{
+	name		"achv_APRIL_CTRL_CAPTURE_VP_small_2"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"867 2321 85 84"
+}
+
+Texture
+{
+	name		"achv_APRIL_CTRL_CAPTURE_VP_small_3"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"867 2407 85 84"
+}
+
+Texture
+{
+	name		"achv_FIND_CAR_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"782 2320 85 84"
+}
+
+Texture
+{
+	name		"achv_FIND_CAR_small_1"
+	fileName	"ui\textures\interation_2\achivments"
+	rect		"782 2320 85 84"
+}
+
+Texture
+{
+	name		"Ship_Salyut_S_ECM_T2_big"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"457 0 450 320"
+}
+
+Texture
+{
+	name		"Ship_Salyut_S_ECM_T3_big"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"457 0 450 320"
+}
+
+Texture
+{
+	name		"Ship_Salyut_S_ECM_T4_big"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"457 0 450 320"
+}
+
+Texture
+{
+	name		"Ship_Salyut_S_ECM_T5_big"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"457 0 450 320"
+}
+
+Texture
+{
+	name		"shipBonus_EMPEROR"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"ItemSubtype_ProtozanCamouflage_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 2 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_ProtozanCamouflage"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"26 2 138 138"
+}
+
+Texture
+{
+	name		"achv_CLOSE_DISTANCE_WIN_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1031 257 83 83"
+}
+
+Texture
+{
+	name		"achv_CLOSE_DISTANCE_WIN_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1032 339 83 83"
+}
+
+Texture
+{
+	name		"achv_CLOSE_DISTANCE_WIN_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1032 422 83 83"
+}
+
+Texture
+{
+	name		"achv_CLOSE_DISTANCE_WIN_small_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1031 257 84 82"
+}
+
+Texture
+{
+	name		"achv_CLOSE_DISTANCE_WIN_small_2"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1032 339 82 83"
+}
+
+Texture
+{
+	name		"achv_CLOSE_DISTANCE_WIN_small_3"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1032 422 83 83"
+}
+
+Texture
+{
+	name		"ItemSubtype_Sehrimnir_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"198 2 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Sehrimnir"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"226 2 138 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_DroneField_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"383 2 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_DroneField"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"973 2 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Albiero_Cloak_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 2 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Albiero_Cloak"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1050 2 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Albiero_MicroWarp_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 2 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Albiero_MicroWarp"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1129 2 70 70"
+}
+
+Texture
+{
+	name		"level_pve_rescue_pirates_base_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"1213 650 604 319"
+}
+
+Texture
+{
+	name		"hud_asteroid_icon_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 411 16 16"
+}
+
+Texture
+{
+	name		"hud_loot_icon_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 455 16 16"
+}
+
+Texture
+{
+	name		"hud_ore_icon_minimap"
+	fileName	"ui\textures\interation_2\hud_screen_3"
+	rect		"752 432 16 16"
+}
+
+Texture
+{
+	name		"achv_ANNIVERSARY_10Y_2012_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1118 87 83 83"
+}
+
+Texture
+{
+	name		"achv_ANNIVERSARY_10Y_2015_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1117 2 83 83"
+}
+
+Texture
+{
+	name		"achv_ANNIVERSARY_10Y_2018_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1118 171 83 83"
+}
+
+Texture
+{
+	name		"achv_ANNIVERSARY_10Y_2021_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1118 254 83 83"
+}
+
+Texture
+{
+	name		"achv_ANNIVERSARY_10Y_2022_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1118 338 83 83"
+}
+
+Texture
+{
+	name		"Ufo_L_GUARD_hangar_atlas"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"7 0 450 320"
+}
+
+Texture
+{
+	name		"ItemSubtype_MassEnergyLeak_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 140 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_MassEnergyLeak"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"26 140 138 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_PhoenixArmour_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"196 140 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_PhoenixArmour"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"974 71 70 70"
+}
+
+Texture
+{
+	name		"level_pve_magnificent_seven_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"1214 968 604 319"
+}
+
+Texture
+{
+	name		"level_pve_magnificent_seven"
+	fileName	"ui\textures\loading_back\level_pve_magnificent_seven"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"dlc_ico_Kirishima_Base"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"316 153 158 72"
+}
+
+Texture
+{
+	name		"dlc_ico_Mole"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"475 4 158 70"
+}
+
+Texture
+{
+	name		"dlc_ico_Phoenix_Base"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"316 77 158 72"
+}
+
+Texture
+{
+	name		"dlc_ico_BloodTormentor_Base"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"476 79 158 70"
+}
+
+Texture
+{
+	name		"dlc_ico_Albireo_Base"
+	fileName	"ui\textures\dlc_bunner"
+	rect		"317 6 158 68"
+}
+
+Texture
+{
+	name		"ItemSubtype_TyphonActive"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"973 147 70 70"
+}
+
+Texture
+{
+	name		"level_pve_stealth_scenario"
+	fileName	"ui\textures\interation_2\qwest"
+	rect		"1214 1288 604 319"
+}
+
+Texture
+{
+	name		"achv_APRIL_2023_FIND_EGG_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1031 507 83 83"
+}
+
+Texture
+{
+	name		"achv_APRIL_2023_FIND_EGG_small_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"1031 507 83 83"
+}
+
+Texture
+{
+	name		"ItemSubtype_Ronin_Stealth_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 278 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Caltrop_StanMine_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"198 278 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Peregrine_Emissions_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"390 278 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Jaguar_SlowerDrone_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 278 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Cyning_Capturer_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 278 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_KrakenMode_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 416 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_SawOne_FireRate_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"198 416 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_MjolnirHook_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"390 416 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Octopus_HealFlow_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 416 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Ronin_Stealth"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1051 147 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Caltrop_StanMine"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1130 147 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Peregrine_Emissions"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"974 218 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Jaguar_SlowerDrone"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1052 220 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Cyning_Capturer"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1129 217 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_KrakenMode"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"973 288 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_SawOne_FireRate"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1050 288 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_MjolnirHook"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1129 289 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Octopus_HealFlow"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"974 363 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Sneeze_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 416 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Sneeze"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1050 362 70 70"
+}
+
+Texture
+{
+	name		"shipBonus_EMPEROR_HULL_RESIST_ALL"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"ItemSubtype_SeeressDrug_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 563 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_HeliconModule_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"198 551 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_HeliconModule"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1130 362 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_SeeressDrug"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"974 432 70 70"
+}
+
+Texture
+{
+	name		"shopIco_Ship_Helicon_L_big"
+	fileName	"ui\textures\ico\ship_icon_1"
+	rect		"907 0 450 320"
+}
+
+Texture
+{
+	name		"ItemSubtype_BaphometModule_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"394 557 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_BaphometModule"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1051 433 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_MagnitkaHadrian_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 557 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_MagnitkaHadrian"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1130 433 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_DragonFlashControl_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 557 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_DragonFlashControl"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"976 506 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_ManulShields_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 694 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_ManulShields"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1051 507 70 70"
+}
+
+Texture
+{
+	name		"shipBonus_ECM_DURATION"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ECM_RANGE_8"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"shipBonus_ECM_ENERGY_8"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"96 289 34 34"
+}
+
+Texture
+{
+	name		"ItemSubtype_HeartCooldownerDec_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"198 694 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_HeartCooldownerDec"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1123 508 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenSouls_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"390 695 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenSouls"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"976 571 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenCommanderBuffer_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"582 696 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenCommanderBuffer"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1052 571 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenChargeFlow_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"774 696 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenChargeFlow"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1127 574 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_BarkBomb_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 832 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_BarkBomb"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"978 639 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_ShrikeHealAll_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"197 832 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_ShrikeHealAll"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1051 638 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_PilumAntiHeat_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"391 831 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_PilumAntiHeat"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1130 649 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_PsiloiStarSail_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"583 831 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_PsiloiStarSail"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"974 721 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Heliboom_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"775 832 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Heliboom"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1051 720 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_BasheActive_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 970 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_BasheActive"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1128 720 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_PerseiActive_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"197 970 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_PerseiActive"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"974 792 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_HellasMine_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"391 970 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_HellasMine"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1051 791 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GG_InvinsibleCone_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 970 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GG_Hipnodancer_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 970 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GG_Pulsar_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 1108 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GG_InvinsibleCone"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"976 860 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GG_Hipnodancer"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1052 862 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GG_Pulsar"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1123 862 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Starpain_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"197 1108 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Nemesis_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"391 1108 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Thunder_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 1108 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_Starpain"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"976 928 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Nemesis"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1050 928 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_Thunder"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1122 928 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_AmberFrontShield_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 1108 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_AmberFrontShield"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"979 1008 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_AthlantaSoulOvercharge"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1052 1008 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_AthlantaSoulStealth"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1126 1008 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_AthlantaSoulInvul"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"979 1085 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_CinquedeaBlackout_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"0 1246 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_CinquedeaBlackout"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1053 1085 70 70"
+}
+
+Texture
+{
+	name		"achv_TEACHING_TRAINS_1"
+	fileName	"ui\textures\interation_2\achivments_2"
+	rect		"862 592 82 82"
+}
+
+Texture
+{
+	name		"ItemSubtype_AceFreezeMine_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"197 1246 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_AceFreezeMine"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1126 1085 70 70"
+}
+
+Texture
+{
+	name		"shipBonus_ROCKET_DAMAGE"
+	fileName	"ui\textures\interation_2\textures_s2\item_icon_s2"
+	rect		"60 289 34 34"
+}
+
+Texture
+{
+	name		"ItemSubtype_CarolDeadShot_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"391 1246 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_CarolDeadShot"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"979 1155 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GlassAttraction"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1052 1155 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_UballRocketRing_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"584 1246 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_UballRocketRing"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"1127 1155 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_SaturnMine_big"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"776 1246 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_SaturnMine"
+	fileName	"ui\textures\ico\active_mod_icon_8"
+	rect		"980 1225 70 70"
+}
+
+Texture
+{
+	name		"shopIco_Ship_Race1_T5_CorLegibus"
+	fileName	"ui\textures\ship\ship_icons_2_64x64"
+	rect		"3 3 64 64"
+}
+
+Texture
+{
+	name		"ItemSubtype_CorV2_TPAlly_big"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"196 1 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_CorV2_TPAlly"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1119 3 70 70"
+}
+
+Texture
+{
+	name		"shopIco_Ship_Race5_S_RECON_RANK5_ev1"
+	fileName	"ui\textures\ship\ship_icons_2_64x64"
+	rect		"67 3 64 64"
+}
+
+Texture
+{
+	name		"ItemSubtype_AthlantaDroneS"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"973 73 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_AthlantaDroneM"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1048 73 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_AthlantaDroneL"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1119 73 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_FireArrow"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"973 143 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_FreezingArrow"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1048 143 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_HealArrow"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1119 143 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_FakeShipBackstabBRAWL"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"973 213 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_StoneShield"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1048 213 70 70"
+}
+
+Texture
+{
+	name		"shopIco_Ship_Race5_S_RECON_RANK5_ev2"
+	fileName	"ui\textures\ship\ship_icons_2_64x64"
+	rect		"131 3 64 64"
+}
+
+Texture
+{
+	name		"shopIco_Ship_Race5_S_RECON_RANK5_ev3"
+	fileName	"ui\textures\ship\ship_icons_2_64x64"
+	rect		"195 3 64 64"
+}
+
+Texture
+{
+	name		"ItemSubtype_GREnergyLance_big"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"388 1 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GREnergyLance"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1119 213 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GRChameleon"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"974 290 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_GRChameleon_big"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"586 3 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenReconBoom_big"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"779 2 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_GreenReconBoom"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1051 290 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_ChaosFreeFlyDMG_big"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"5 142 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_ChaosFreeFlyDMG"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"1120 290 70 70"
+}
+
+Texture
+{
+	name		"ItemSubtype_ChaosFreeFlySpeed_big"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"197 141 192 138"
+}
+
+Texture
+{
+	name		"ItemSubtype_ChaosFreeFlySpeed"
+	fileName	"ui\textures\ico\active_mod_icon_9"
+	rect		"974 366 70 70"
+}
+

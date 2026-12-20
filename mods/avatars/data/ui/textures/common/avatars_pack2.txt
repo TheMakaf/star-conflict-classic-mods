@@ -1,0 +1,2792 @@
+Texture
+{
+	name		"avatar_pack2_1"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"3 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_2"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"122 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_3"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"235 5 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_4"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 6 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_5"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 7 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_6"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"3 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_7"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"120 117 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_8"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"237 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_9"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"351 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_10"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"469 120 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_11"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"2 235 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_12"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 237 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_13"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"234 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_14"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 237 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_15"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"467 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_16"
+	fileName	"ui\textures\avatars\st_55"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_17"
+	fileName	"ui\textures\avatars\st_56"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_18"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 351 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_19"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"353 351 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_20"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"467 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_44"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"589 464 110 110"
+}
+
+Texture
+{
+	name		"avatar_43"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"585 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_41"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"584 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_40"
+	fileName	"ui\textures\avatars\st_60"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_42"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"584 233 110 110"
+}
+
+Texture
+{
+	name		"avatar_39"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-192 366 110 110"
+}
+
+Texture
+{
+	name		"avatar_38"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-309 364 110 110"
+}
+
+Texture
+{
+	name		"avatar_37"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-425 362 110 110"
+}
+
+Texture
+{
+	name		"avatar_35"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-649 365 110 110"
+}
+
+Texture
+{
+	name		"avatar_36"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-539 364 110 110"
+}
+
+Texture
+{
+	name		"avatar_34"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-193 249 110 110"
+}
+
+Texture
+{
+	name		"avatar_33"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-303 248 110 110"
+}
+
+Texture
+{
+	name		"avatar_32"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-418 249 110 110"
+}
+
+Texture
+{
+	name		"avatar_31"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-541 249 110 110"
+}
+
+Texture
+{
+	name		"avatar_30"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-656 248 110 110"
+}
+
+Texture
+{
+	name		"avatar_29"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-194 133 110 110"
+}
+
+Texture
+{
+	name		"avatar_28"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-309 132 110 110"
+}
+
+Texture
+{
+	name		"avatar_26"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-540 133 110 110"
+}
+
+Texture
+{
+	name		"avatar_27"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-428 134 110 110"
+}
+
+Texture
+{
+	name		"avatar_25"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-658 132 110 110"
+}
+
+Texture
+{
+	name		"avatar_23"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-309 17 110 110"
+}
+
+Texture
+{
+	name		"avatar_22"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-425 18 110 110"
+}
+
+Texture
+{
+	name		"avatar_24"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"-194 19 110 110"
+}
+
+Texture
+{
+	name		"avatar_21"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"120 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_20"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"4 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_18"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 351 110 110"
+}
+
+Texture
+{
+	name		"avatar_19"
+	fileName	"ui\textures\avatars\st_19"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_17"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"238 351 110 110"
+}
+
+Texture
+{
+	name		"avatar_16"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"119 348 110 110"
+}
+
+Texture
+{
+	name		"avatar_15"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"3 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_14"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"466 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_13"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"350 237 110 110"
+}
+
+Texture
+{
+	name		"avatar_12"
+	fileName	"ui\textures\avatars\st_12"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_11"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"119 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_10"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"3 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_9"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 120 110 110"
+}
+
+Texture
+{
+	name		"avatar_8"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"235 120 110 110"
+}
+
+Texture
+{
+	name		"avatar_6"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"2 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_7"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"119 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_4"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"353 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_3"
+	fileName	"ui\textures\avatars\st_3"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_2"
+	fileName	"ui\textures\avatars\st_2"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_1"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"3 1 110 110"
+}
+
+Texture
+{
+	name		"avatar_default"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"467 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_5"
+	fileName	"ui\textures\avatars\st_5"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_21"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_22"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"584 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_23"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"584 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_24"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"585 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_25"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"3 468 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_26"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"122 468 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_27"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_28"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"351 465 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_29"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"467 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_45"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"700 2 110 110"
+}
+
+Texture
+{
+	name		"avatar_46"
+	fileName	"ui\textures\avatars\st_66"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_47"
+	fileName	"ui\textures\avatars\st_67"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_48"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"701 348 110 110"
+}
+
+Texture
+{
+	name		"avatar_49"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"701 465 110 110"
+}
+
+Texture
+{
+	name		"avatar_50"
+	fileName	"ui\textures\avatars\st_70"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_51"
+	fileName	"ui\textures\avatars\st_71"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_52"
+	fileName	"ui\textures\avatars\st_72"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_53"
+	fileName	"ui\textures\avatars\st_73"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_54"
+	fileName	"ui\textures\avatars\st_74"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_55"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"700 811 110 110"
+}
+
+Texture
+{
+	name		"avatar_56"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"815 3 110 110"
+}
+
+Texture
+{
+	name		"quest_default"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"468 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_67"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"815 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_68"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"814 232 110 110"
+}
+
+Texture
+{
+	name		"avatar_69"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"817 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_70"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"816 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_71"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"816 581 110 110"
+}
+
+Texture
+{
+	name		"avatar_72"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"816 696 110 110"
+}
+
+Texture
+{
+	name		"avatar_73"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"816 813 110 110"
+}
+
+Texture
+{
+	name		"avatar_74"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"934 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_75"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"935 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_100"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"931 232 110 110"
+}
+
+Texture
+{
+	name		"avatar_101"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"934 347 110 110"
+}
+
+Texture
+{
+	name		"avatar_102"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"931 465 110 110"
+}
+
+Texture
+{
+	name		"avatar_103"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"931 581 110 110"
+}
+
+Texture
+{
+	name		"avatar_104"
+	fileName	"ui\textures\avatars\st_104"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_105"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1051 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_106"
+	fileName	"ui\textures\avatars\st_106"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_107"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1051 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_108"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_109"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 120 110 110"
+}
+
+Texture
+{
+	name		"avatar_110"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 235 110 110"
+}
+
+Texture
+{
+	name		"avatar_111"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_112"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1166 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_113"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_114"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 700 110 110"
+}
+
+Texture
+{
+	name		"avatar_115"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1170 816 110 110"
+}
+
+Texture
+{
+	name		"avatar_116"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1051 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_117"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1050 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_118"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1052 698 110 110"
+}
+
+Texture
+{
+	name		"avatar_119"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1054 815 110 110"
+}
+
+Texture
+{
+	name		"avatar_120"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 468 110 110"
+}
+
+Texture
+{
+	name		"avatar_121"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_122"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 120 110 110"
+}
+
+Texture
+{
+	name		"avatar_123"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1283 233 110 110"
+}
+
+Texture
+{
+	name		"avatar_124"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1285 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_125"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 464 110 110"
+}
+
+Texture
+{
+	name		"avatar_126"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1283 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_127"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"3 932 110 110"
+}
+
+Texture
+{
+	name		"avatar_128"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"585 932 110 110"
+}
+
+Texture
+{
+	name		"avatar_129"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"467 931 110 110"
+}
+
+Texture
+{
+	name		"avatar_130"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"351 930 110 110"
+}
+
+Texture
+{
+	name		"avatar_131"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"236 933 110 110"
+}
+
+Texture
+{
+	name		"avatar_132"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"120 931 110 110"
+}
+
+Texture
+{
+	name		"avatar_133"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"933 698 110 110"
+}
+
+Texture
+{
+	name		"avatar_134"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"701 930 110 110"
+}
+
+Texture
+{
+	name		"avatar_135"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"934 814 110 110"
+}
+
+Texture
+{
+	name		"avatar_136"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"817 932 110 110"
+}
+
+Texture
+{
+	name		"avatar_137"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"934 932 110 110"
+}
+
+Texture
+{
+	name		"avatar_138"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1052 932 110 110"
+}
+
+Texture
+{
+	name		"avatar_139"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1167 932 110 110"
+}
+
+Texture
+{
+	name		"avatar_140"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 934 110 110"
+}
+
+Texture
+{
+	name		"avatar_141"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"3 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_142"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"119 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_143"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"236 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_144"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_145"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"469 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_146"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"584 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_147"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"701 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_148"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 697 110 110"
+}
+
+Texture
+{
+	name		"avatar_149"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"817 1050 110 110"
+}
+
+Texture
+{
+	name		"avatar_150"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"933 1047 110 110"
+}
+
+Texture
+{
+	name		"avatar_151"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 814 110 110"
+}
+
+Texture
+{
+	name		"avatar_152"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1050 1049 110 110"
+}
+
+Texture
+{
+	name		"avatar_153"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1403 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_154"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1402 120 110 110"
+}
+
+Texture
+{
+	name		"avatar_155"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1402 232 110 110"
+}
+
+Texture
+{
+	name		"avatar_156"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1403 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_157"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1400 463 110 110"
+}
+
+Texture
+{
+	name		"avatar_158"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1402 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_159"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1401 698 110 110"
+}
+
+Texture
+{
+	name		"avatar_160"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1403 812 110 110"
+}
+
+Texture
+{
+	name		"avatar_161"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1403 930 110 110"
+}
+
+Texture
+{
+	name		"avatar_162"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1402 1047 110 110"
+}
+
+Texture
+{
+	name		"avatar_163"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1166 1047 110 110"
+}
+
+Texture
+{
+	name		"avatar_164"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"1284 1047 110 110"
+}
+
+Texture
+{
+	name		"avatar_165"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"4 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_166"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"121 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_167"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"238 465 110 110"
+}
+
+Texture
+{
+	name		"avatar_168"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 465 110 110"
+}
+
+Texture
+{
+	name		"avatar_169"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"466 465 110 110"
+}
+
+Texture
+{
+	name		"avatar_170"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"3 580 110 110"
+}
+
+Texture
+{
+	name		"avatar_171"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"120 581 110 110"
+}
+
+Texture
+{
+	name		"avatar_172"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"235 581 110 110"
+}
+
+Texture
+{
+	name		"avatar_173"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 581 110 110"
+}
+
+Texture
+{
+	name		"avatar_174"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"468 581 110 110"
+}
+
+Texture
+{
+	name		"avatar_175"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"4 696 110 110"
+}
+
+Texture
+{
+	name		"avatar_176"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"119 697 110 110"
+}
+
+Texture
+{
+	name		"avatar_177"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"237 697 110 110"
+}
+
+Texture
+{
+	name		"avatar_178"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 697 110 110"
+}
+
+Texture
+{
+	name		"avatar_179"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"469 696 110 110"
+}
+
+Texture
+{
+	name		"avatar_180"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"4 812 110 110"
+}
+
+Texture
+{
+	name		"avatar_181"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"119 812 110 110"
+}
+
+Texture
+{
+	name		"avatar_182"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"235 812 110 110"
+}
+
+Texture
+{
+	name		"avatar_183"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"352 812 110 110"
+}
+
+Texture
+{
+	name		"avatar_184"
+	fileName	"ui\textures\interation_2\avatars"
+	rect		"468 812 110 110"
+}
+
+Texture
+{
+	name		"avatar_185"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 2 110 110"
+}
+
+Texture
+{
+	name		"avatar_186"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"815 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_187"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"702 117 110 110"
+}
+
+Texture
+{
+	name		"avatar_188"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"815 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_189"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"701 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_190"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"815 235 110 110"
+}
+
+Texture
+{
+	name		"avatar_191"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_192"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"817 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_193"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"702 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_194"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"817 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_pack2_30"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"3 468 110 110"
+}
+
+Texture
+{
+	name		"avatar_195"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"5 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_196"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"122 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_197"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_198"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_199"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_200"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"584 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_201"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"699 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_202"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"815 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_203"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"3 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_204"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_205"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"238 702 110 110"
+}
+
+Texture
+{
+	name		"avatar_206"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 702 110 110"
+}
+
+Texture
+{
+	name		"avatar_207"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"469 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_208"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"584 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_209"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 702 110 110"
+}
+
+Texture
+{
+	name		"avatar_210"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"815 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_211"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"4 819 110 110"
+}
+
+Texture
+{
+	name		"avatar_212"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 819 110 110"
+}
+
+Texture
+{
+	name		"avatar_213"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"237 819 110 110"
+}
+
+Texture
+{
+	name		"avatar_214"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 819 110 110"
+}
+
+Texture
+{
+	name		"avatar_215"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 819 110 110"
+}
+
+Texture
+{
+	name		"avatar_216"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 819 110 110"
+}
+
+Texture
+{
+	name		"avatar_217"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 819 110 105"
+}
+
+Texture
+{
+	name		"avatar_218"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"931 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_219"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"934 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_220"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"934 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_221"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"934 351 110 110"
+}
+
+Texture
+{
+	name		"avatar_222"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"934 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_223"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"934 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_224"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_225"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_226"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_227"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 350 110 110"
+}
+
+Texture
+{
+	name		"avatar_228"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_229"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_230"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"934 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_231"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1049 702 110 105"
+}
+
+Texture
+{
+	name		"avatar_232"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 3 110 110"
+}
+
+Texture
+{
+	name		"avatar_233"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_234"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"821 820 110 110"
+}
+
+Texture
+{
+	name		"avatar_235"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"937 820 110 110"
+}
+
+Texture
+{
+	name		"avatar_236"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1052 820 110 110"
+}
+
+Texture
+{
+	name		"avatar_237"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_238"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_239"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_240"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_241"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 118 110 110"
+}
+
+Texture
+{
+	name		"avatar_242"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 234 110 110"
+}
+
+Texture
+{
+	name		"avatar_243"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 349 110 110"
+}
+
+Texture
+{
+	name		"avatar_244"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 466 110 110"
+}
+
+Texture
+{
+	name		"avatar_245"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1165 820 110 110"
+}
+
+Texture
+{
+	name		"avatar_246"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 702 110 110"
+}
+
+Texture
+{
+	name		"avatar_247"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1164 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_248"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 583 110 110"
+}
+
+Texture
+{
+	name		"avatar_249"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1281 701 110 110"
+}
+
+Texture
+{
+	name		"avatar_250"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1282 818 110 110"
+}
+
+Texture
+{
+	name		"avatar_251"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 936 110 110"
+}
+
+Texture
+{
+	name		"avatar_252"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"120 936 110 110"
+}
+
+Texture
+{
+	name		"avatar_253"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"237 936 110 110"
+}
+
+Texture
+{
+	name		"avatar_254"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"353 936 110 110"
+}
+
+Texture
+{
+	name		"avatar_255"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 936 110 110"
+}
+
+Texture
+{
+	name		"avatar_256"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 936 110 110"
+}
+
+Texture
+{
+	name		"avatar_257"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"699 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_258"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"816 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_259"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"933 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_260"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1050 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_261"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1166 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_262"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1282 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_263"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_264"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_265"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"237 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_266"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"353 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_267"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_268"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_269"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"701 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_270"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"816 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_271"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"933 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_272"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1050 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_273"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1166 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_274"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1282 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_275"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_276"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_277"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"237 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_278"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_279"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_280"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_281"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_282"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"816 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_283"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"933 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_284"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1050 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_285"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1166 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_286"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1282 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_287"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_288"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_289"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_290"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_291"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_292"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_293"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_294"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_295"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_296"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_297"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 4 110 110"
+}
+
+Texture
+{
+	name		"avatar_298"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_299"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_300"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_301"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_302"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 119 110 110"
+}
+
+Texture
+{
+	name		"avatar_303"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_304"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_305"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_306"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_307"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 236 110 110"
+}
+
+Texture
+{
+	name		"avatar_308"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_309"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_310"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_311"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_312"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 352 110 110"
+}
+
+Texture
+{
+	name		"avatar_313"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_314"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_315"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_316"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_317"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 467 110 110"
+}
+
+Texture
+{
+	name		"avatar_318"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_319"
+	fileName	"ui\textures\avatars\st_319"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_320"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_321"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_322"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 582 110 110"
+}
+
+Texture
+{
+	name		"avatar_323"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1399 700 110 110"
+}
+
+Texture
+{
+	name		"avatar_324"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1515 700 110 110"
+}
+
+Texture
+{
+	name		"avatar_325"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 700 110 110"
+}
+
+Texture
+{
+	name		"avatar_326"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 700 110 110"
+}
+
+Texture
+{
+	name		"avatar_327"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 700 110 110"
+}
+
+Texture
+{
+	name		"avatar_328"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 818 110 110"
+}
+
+Texture
+{
+	name		"avatar_329"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 818 110 110"
+}
+
+Texture
+{
+	name		"avatar_330"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 818 110 110"
+}
+
+Texture
+{
+	name		"avatar_331"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 818 110 110"
+}
+
+Texture
+{
+	name		"avatar_332"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 818 110 110"
+}
+
+Texture
+{
+	name		"avatar_333"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_334"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_335"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_336"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_337"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1863 935 110 110"
+}
+
+Texture
+{
+	name		"avatar_338"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_339"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_340"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_341"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_342"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 1053 110 110"
+}
+
+Texture
+{
+	name		"avatar_343"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_344"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_345"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_346"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_347"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1863 1170 110 110"
+}
+
+Texture
+{
+	name		"avatar_348"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_349"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_350"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_351"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1746 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_352"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1862 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_353"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 1403 110 110"
+}
+
+Texture
+{
+	name		"avatar_354"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"120 1403 110 110"
+}
+
+Texture
+{
+	name		"avatar_355"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_356"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_357"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_358"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 1521 110 110"
+}
+
+Texture
+{
+	name		"avatar_359"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 1521 110 110"
+}
+
+Texture
+{
+	name		"avatar_360"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 1521 110 110"
+}
+
+Texture
+{
+	name		"avatar_361"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"353 1521 110 110"
+}
+
+Texture
+{
+	name		"avatar_362"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"468 1521 110 110"
+}
+
+Texture
+{
+	name		"avatar_363"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_364"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"6 1637 110 110"
+}
+
+Texture
+{
+	name		"avatar_365"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"121 1637 110 110"
+}
+
+Texture
+{
+	name		"avatar_366"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"236 1637 110 110"
+}
+
+Texture
+{
+	name		"avatar_367"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"352 1637 110 110"
+}
+
+Texture
+{
+	name		"avatar_368"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"933 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_369"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1050 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_370"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1166 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_371"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1282 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_372"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"583 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_373"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"700 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_374"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"816 1286 110 110"
+}
+
+Texture
+{
+	name		"avatar_375"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"816 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_376"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"933 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_377"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1050 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_378"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1166 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_379"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1282 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_380"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1398 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_381"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1514 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_382"
+	fileName	"ui\textures\avatars_pack2"
+	rect		"1630 1404 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_20"
+	fileName	"ui\textures\avatars\sc_20"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_21"
+	fileName	"ui\textures\avatars\sc_21"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_22"
+	fileName	"ui\textures\avatars\sc_22"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_23"
+	fileName	"ui\textures\avatars\sc_23"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_24"
+	fileName	"ui\textures\avatars\sc_24"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_25"
+	fileName	"ui\textures\avatars\sc_25"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_26"
+	fileName	"ui\textures\avatars\sc_26"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_27"
+	fileName	"ui\textures\avatars\sc_27"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_28"
+	fileName	"ui\textures\avatars\sc_28"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_29"
+	fileName	"ui\textures\avatars\sc_29"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_30"
+	fileName	"ui\textures\avatars\sc_30"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_31"
+	fileName	"ui\textures\avatars\sc_31"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_32"
+	fileName	"ui\textures\avatars\sc_32"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_33"
+	fileName	"ui\textures\avatars\sc_33"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_34"
+	fileName	"ui\textures\avatars\sc_34"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_35"
+	fileName	"ui\textures\avatars\sc_35"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_36"
+	fileName	"ui\textures\avatars\sc_36"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_37"
+	fileName	"ui\textures\avatars\sc_37"
+	rect		"0 0 110 110"
+}
+
+Texture
+{
+	name		"avatar_sc_38"
+	fileName	"ui\textures\avatars\sc_38"
+	rect		"0 0 110 110"
+}

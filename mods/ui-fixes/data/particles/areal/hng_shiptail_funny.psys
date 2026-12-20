@@ -1,0 +1,671 @@
+effect
+{
+	cycle_time 6.70833
+	playback_mode once
+	dynamic_bounds
+
+	system particleShape1
+	{
+		type chains
+		{
+			material particles/chains
+			{
+				DiffuseSampler "textures\effects\trails\wavetrail"
+				UserParam0_Float4 ( 1 1 )
+				pins
+				{
+					User0 1 User1 0 User3 0
+				}
+			}
+		}
+		lifetime 1.400000
+		scaleX 1.000000
+		scaleY 2.000000
+	}
+
+	system particleShape2
+	{
+		type flares
+		{
+			material particles/flares
+			{
+				UserParam0_Float4 ( 1 0 )
+				pins
+				{
+					User0 1 User1 0 User3 0
+				}
+			}
+			nebulosity 0.300000
+		}
+		move_type full_inherit
+		lifetime 0.120000
+		scaleX 0.598633
+		scaleY 0.299805
+	}
+
+	system confetti_particleShape1
+	{
+		type anim_sprites_rotation
+		{
+			material particles/default
+			{
+				DiffuseSampler "textures\effects\shaded\confetti"
+				NormalSampler "textures\effects\shaded\confetti"
+				UserParam0_Float4 ( 1 0 1.0625 0 )
+				pins
+				{
+					User0 7 User1 0 User3 0
+				}
+			}
+			num_frames 16 1
+		}
+		move_type velocity_inherit
+		lifetime 6.000000
+		lifetime_rrange 0.300000
+		scaleX 0.148438
+		scaleY 0.148438
+	}
+
+	system confetti_particleShape2
+	{
+		type anim_sprites_rotation
+		{
+			material particles/default
+			{
+				DiffuseSampler "textures\effects\shaded\confetti"
+				NormalSampler "textures\effects\shaded\confetti"
+				UserParam0_Float4 ( 1 0 1.0625 0 )
+				pins
+				{
+					User0 7 User1 0 User3 0
+				}
+			}
+			num_frames 16 1
+		}
+		move_type velocity_inherit
+		lifetime 6.000000
+		lifetime_rrange 0.300000
+		scaleX 0.148438
+		scaleY 0.148438
+	}
+
+	direct_emitter emitter1
+	{
+		rate 5.000000
+		speed_rate_factor 300 40
+		velocity 15.000000
+		direction ( 0.000000 0.000000 1.000000 )
+	}
+
+	omni_emitter emitter2
+	{
+		position ( 0.000000 0.000000 1.993260 )
+		velocity 0.000000
+	}
+
+	direct_emitter confetti_emitter1
+	{
+		rate 50.000000
+		velocity 15.000000
+		velocity_rrange 5.000000
+		direction ( 1.000000 0.000000 -0.000000 )
+		spread 0.140500
+	}
+
+	direct_emitter confetti_emitter2
+	{
+		rate 50.000000
+		velocity 15.000000
+		velocity_rrange 5.000000
+		direction ( -1.000000 0.000000 -0.000000 )
+		spread 0.140500
+	}
+
+	opacity_ramp particleShape1OpRamp
+	{
+		num_points 4
+		{
+			0 0.5
+			0.089981 1
+			0.185 0.56198
+			0.99997 0
+		}
+	}
+
+	scaleX_ramp particleShape1SXRamp
+	{
+		min_value 0
+		max_value 2
+		num_points 7
+		{
+			0 0.04958
+			0.054993 1
+			0.125 1
+			0.25998 0.26446
+			0.62 0.31811
+			0.855 0.61158
+			0.99997 1
+		}
+	}
+
+	propPP_table1d_user1 particleShape1PropExp
+	{
+		num_points 2
+		{
+			0 1 
+		}
+	}
+
+	color_table1d_propPP_table1d_propPP_table1d_propPP particleShape1ColorExpC
+	{
+		x
+		{
+			num_points 20
+			{
+				0 0.00040737 0.00081473 0.0012221 0.0016295 0.0020368 0.0024442 0.0028516 0.0032627 0.0037033 0.0041769 0.0046839 0.0052252 0.0058013 0.0064129 0.0070605 0.0077447 0.0084662 0.0092253 0.010023 
+			}
+		}
+		y
+		{
+			num_points 20
+			{
+				0 0.00081474 0.0016295 0.0024442 0.0032627 0.0041769 0.0052252 0.0064129 0.0077448 0.0092253 0.010859 0.01265 0.014603 0.016721 0.019008 0.021468 0.024104 0.02692 0.029919 0.033105 
+			}
+		}
+		z
+		{
+			num_points 20
+			{
+				0 0.0012221 0.0024442 0.0037033 0.0052252 0.0070605 0.0092253 0.011735 0.014603 0.017843 0.021468 0.025489 0.029919 0.034768 0.040047 0.045767 0.051936 0.058565 0.065663 0.073239 
+			}
+		}
+	}
+
+	frameIdx_table1d_time particleShape1FrameIdxExpC
+	{
+		num_points 2
+		{
+			11.99 10.313 
+		}
+	}
+
+	color_value_value_value particleShape1ColorExpD_0
+	{
+		x
+		{
+			value 0.1
+		}
+		y
+		{
+			value 0.2
+		}
+		z
+		{
+			value 0.3
+		}
+	}
+
+	color_table2d_lifetime_propPP_table2d_lifetime_propPP_table2d_lifetime_propPP particleShape1ColorExpD_1
+	{
+		x
+		{
+			num_columns 2
+			num_rows 2
+			{
+				0 0.1 
+				0 0 
+			}
+		}
+		y
+		{
+			num_columns 2
+			num_rows 2
+			{
+				0 0.2 
+				0 0 
+			}
+		}
+		z
+		{
+			num_columns 2
+			num_rows 2
+			{
+				0 0.3 
+				0 0 
+			}
+		}
+	}
+
+	velocity_value_mult particleShape1VelExpD
+	{
+			value 0.7
+	}
+
+	frameIdx_table1d_lifetime_add particleShape1FrameIdxExpD
+	{
+		num_points 2
+		{
+			-0.002 0 
+		}
+	}
+
+	color_ramp particleShape2ColRamp
+	{
+		x
+		{
+			num_points 1
+			{
+				0.99998 0.12549
+			}
+		}
+		y
+		{
+			num_points 1
+			{
+				0.99998 0.20392
+			}
+		}
+		z
+		{
+			num_points 1
+			{
+				0.99998 1
+			}
+		}
+	}
+
+	opacity_ramp particleShape2OpRamp
+	{
+		min_value 0
+		max_value 0.2
+		num_points 4
+		{
+			0 0
+			0.099991 1
+			0.89995 1
+			0.99997 0
+		}
+	}
+
+	opacity_ramp confetti_particleShape1OpRamp
+	{
+		num_points 2
+		{
+			0.72995 1
+			0.99997 0
+		}
+	}
+
+	propPP_table1d_rand confetti_particleShape1PropExp
+	{
+		num_points 2
+		{
+			1 0 
+		}
+	}
+
+	color_table1d_rand_table1d_rand_table1d_rand confetti_particleShape1ColorExpC
+	{
+		x
+		{
+			num_points 20
+			{
+				0 0.0041769 0.010859 0.021468 0.03648 0.056304 0.081302 0.1118 0.1481 0.19049 0.23921 0.29452 0.35666 0.42583 0.50226 0.58614 0.67767 0.77704 0.88442 1 
+			}
+		}
+		y
+		{
+			num_points 20
+			{
+				0 0.0041769 0.010859 0.021468 0.03648 0.056304 0.081302 0.1118 0.1481 0.19049 0.23921 0.29452 0.35666 0.42583 0.50226 0.58614 0.67767 0.77704 0.88442 1 
+			}
+		}
+		z
+		{
+			num_points 20
+			{
+				0 0.0041769 0.010859 0.021468 0.03648 0.056304 0.081302 0.1118 0.1481 0.19049 0.23921 0.29452 0.35666 0.42583 0.50226 0.58614 0.67767 0.77704 0.88442 1 
+			}
+		}
+	}
+
+	twist_table1d_rand confetti_particleShape1TwistExpC
+	{
+		num_points 2
+		{
+			0 6.2832 
+		}
+	}
+
+	frameIdx_table1d_rand confetti_particleShape1FrameIdxExpC
+	{
+		num_points 2
+		{
+			0 1 
+		}
+	}
+
+	twist_table1d_propPP_add confetti_particleShape1TwistExpD
+	{
+		num_points 2
+		{
+			-0.10472 0.10472 
+		}
+	}
+
+	velocity_value_mult confetti_particleShape1VelExpD_0
+	{
+			value 0.94
+	}
+
+	velocity_table1d_rand_add_table1d_rand_add_table1d_rand_add confetti_particleShape1VelExpD_1
+	{
+		x
+		{
+			num_points 2
+			{
+				2 -2 
+			}
+		}
+		y
+		{
+			num_points 2
+			{
+				2 -2 
+			}
+		}
+		z
+		{
+			num_points 2
+			{
+				-2 2 
+			}
+		}
+	}
+
+	frameIdx_value_add confetti_particleShape1FrameIdxExpD
+	{
+		value 0.13
+	}
+
+	opacity_ramp confetti_particleShape2OpRamp
+	{
+		num_points 2
+		{
+			0.72995 1
+			0.99997 0
+		}
+	}
+
+	propPP_table1d_rand confetti_particleShape2PropExp
+	{
+		num_points 2
+		{
+			1 0 
+		}
+	}
+
+	color_table1d_rand_table1d_rand_table1d_rand confetti_particleShape2ColorExpC
+	{
+		x
+		{
+			num_points 20
+			{
+				0 0.0041769 0.010859 0.021468 0.03648 0.056304 0.081302 0.1118 0.1481 0.19049 0.23921 0.29452 0.35666 0.42583 0.50226 0.58614 0.67767 0.77704 0.88442 1 
+			}
+		}
+		y
+		{
+			num_points 20
+			{
+				0 0.0041769 0.010859 0.021468 0.03648 0.056304 0.081302 0.1118 0.1481 0.19049 0.23921 0.29452 0.35666 0.42583 0.50226 0.58614 0.67767 0.77704 0.88442 1 
+			}
+		}
+		z
+		{
+			num_points 20
+			{
+				0 0.0041769 0.010859 0.021468 0.03648 0.056304 0.081302 0.1118 0.1481 0.19049 0.23921 0.29452 0.35666 0.42583 0.50226 0.58614 0.67767 0.77704 0.88442 1 
+			}
+		}
+	}
+
+	twist_table1d_rand confetti_particleShape2TwistExpC
+	{
+		num_points 2
+		{
+			0 6.2832 
+		}
+	}
+
+	frameIdx_table1d_rand confetti_particleShape2FrameIdxExpC
+	{
+		num_points 2
+		{
+			0 1 
+		}
+	}
+
+	twist_table1d_propPP_add confetti_particleShape2TwistExpD
+	{
+		num_points 2
+		{
+			-0.10472 0.10472 
+		}
+	}
+
+	velocity_value_mult confetti_particleShape2VelExpD_0
+	{
+			value 0.94
+	}
+
+	velocity_table1d_rand_add_table1d_rand_add_table1d_rand_add confetti_particleShape2VelExpD_1
+	{
+		x
+		{
+			num_points 2
+			{
+				2 -2 
+			}
+		}
+		y
+		{
+			num_points 2
+			{
+				2 -2 
+			}
+		}
+		z
+		{
+			num_points 2
+			{
+				-2 2 
+			}
+		}
+	}
+
+	frameIdx_value_add confetti_particleShape2FrameIdxExpD
+	{
+		value 0.13
+	}
+
+	gravity gravityField1
+	{
+		spatial_type local
+		force 5.000000
+	}
+
+	binders
+	{
+		emitter1 particleShape1
+		particleShape1OpRamp particleShape1
+		particleShape1SXRamp particleShape1
+		particleShape1ColorExpD_0 particleShape1
+		particleShape1ColorExpD_1 particleShape1
+		particleShape1VelExpD particleShape1
+		particleShape1FrameIdxExpD particleShape1
+		particleShape1PropExp particleShape1 on_creation
+		particleShape1ColorExpC particleShape1 on_creation
+		particleShape1FrameIdxExpC particleShape1 on_creation
+		emitter2 particleShape2
+		particleShape2ColRamp particleShape2
+		particleShape2OpRamp particleShape2
+		confetti_emitter1 confetti_particleShape1
+		gravityField1 confetti_particleShape1
+		confetti_particleShape1OpRamp confetti_particleShape1
+		confetti_particleShape1TwistExpD confetti_particleShape1
+		confetti_particleShape1VelExpD_0 confetti_particleShape1
+		confetti_particleShape1VelExpD_1 confetti_particleShape1
+		confetti_particleShape1FrameIdxExpD confetti_particleShape1
+		confetti_particleShape1PropExp confetti_particleShape1 on_creation
+		confetti_particleShape1ColorExpC confetti_particleShape1 on_creation
+		confetti_particleShape1TwistExpC confetti_particleShape1 on_creation
+		confetti_particleShape1FrameIdxExpC confetti_particleShape1 on_creation
+		confetti_emitter2 confetti_particleShape2
+		gravityField1 confetti_particleShape2
+		confetti_particleShape2OpRamp confetti_particleShape2
+		confetti_particleShape2TwistExpD confetti_particleShape2
+		confetti_particleShape2VelExpD_0 confetti_particleShape2
+		confetti_particleShape2VelExpD_1 confetti_particleShape2
+		confetti_particleShape2FrameIdxExpD confetti_particleShape2
+		confetti_particleShape2PropExp confetti_particleShape2 on_creation
+		confetti_particleShape2ColorExpC confetti_particleShape2 on_creation
+		confetti_particleShape2TwistExpC confetti_particleShape2 on_creation
+		confetti_particleShape2FrameIdxExpC confetti_particleShape2 on_creation
+	}
+}
+
+effect_bound
+{
+	( -36.4 -39.9 -32.8 37.4 14.2 25.3 )
+}
+
+meta_info
+{
+	ps_info
+	{
+		particleShape1
+		{
+			editor_chains
+			0
+		}
+		particleShape2
+		{
+			editor_flares
+			0
+		}
+		confetti_particleShape1
+		{
+			editor_sprites
+			0
+		}
+		confetti_particleShape2
+		{
+			editor_sprites
+			0
+		}
+	}
+
+	attr_info
+	{
+		particleShape1OpRamp attractor opacity eq ramp local lifetime 0 1
+		particleShape1SXRamp attractor scaleX eq ramp local lifetime 0 2
+		particleShape1PropExp attractor propPP eq expression local
+		{
+			"user1" 20 20
+		}
+		particleShape1ColorExpC attractor color eq expression local
+		{
+			"<<0.1*propPP,0.2*propPP,0.3*propPP>>" 20 20
+		}
+		particleShape1FrameIdxExpC attractor frameIdx eq expression local
+		{
+			"0.25*(48-time)" 20 20
+		}
+		particleShape1ColorExpD_0 attractor color eq expression local
+		{
+			"<<0.1,0.2,0.3>>" 20 20
+		}
+		particleShape1ColorExpD_1 attractor color eq expression local
+		{
+			"<<0.1*propPP*(1-lifetime),0.2*propPP*(1-lifetime),0.3*propPP*(1-lifetime)>>" 20 20
+		}
+		particleShape1VelExpD attractor velocity mult expression local
+		{
+			"0.7" 20 20
+		}
+		particleShape1FrameIdxExpD attractor frameIdx add expression local
+		{
+			"-0.002*(1-lifetime)" 20 20
+		}
+		particleShape2ColRamp attractor color eq ramp local lifetime 0 1
+		particleShape2OpRamp attractor opacity eq ramp local lifetime 0 0.2
+		confetti_particleShape1OpRamp attractor opacity eq ramp local lifetime 0 1
+		confetti_particleShape1PropExp attractor propPP eq expression local
+		{
+			"1-rand(2)" 20 20
+		}
+		confetti_particleShape1ColorExpC attractor color eq expression local
+		{
+			"<<rand(1),rand(1),rand(1)>>" 20 20
+		}
+		confetti_particleShape1TwistExpC attractor twist eq expression local
+		{
+			"rand(360)" 20 20
+		}
+		confetti_particleShape1FrameIdxExpC attractor frameIdx eq expression local
+		{
+			"rand(1)" 20 20
+		}
+		confetti_particleShape1TwistExpD attractor twist add expression local
+		{
+			"6*propPP" 20 20
+		}
+		confetti_particleShape1VelExpD_0 attractor velocity mult expression local
+		{
+			"0.94" 20 20
+		}
+		confetti_particleShape1VelExpD_1 attractor velocity add expression local
+		{
+			"<<2*(1-rand(2)),2*(1-rand(2)),2*(1-rand(2))>>" 20 20
+		}
+		confetti_particleShape1FrameIdxExpD attractor frameIdx add expression local
+		{
+			"0.13" 20 20
+		}
+		confetti_particleShape2OpRamp attractor opacity eq ramp local lifetime 0 1
+		confetti_particleShape2PropExp attractor propPP eq expression local
+		{
+			"1-rand(2)" 20 20
+		}
+		confetti_particleShape2ColorExpC attractor color eq expression local
+		{
+			"<<rand(1),rand(1),rand(1)>>" 20 20
+		}
+		confetti_particleShape2TwistExpC attractor twist eq expression local
+		{
+			"rand(360)" 20 20
+		}
+		confetti_particleShape2FrameIdxExpC attractor frameIdx eq expression local
+		{
+			"rand(1)" 20 20
+		}
+		confetti_particleShape2TwistExpD attractor twist add expression local
+		{
+			"6*propPP" 20 20
+		}
+		confetti_particleShape2VelExpD_0 attractor velocity mult expression local
+		{
+			"0.94" 20 20
+		}
+		confetti_particleShape2VelExpD_1 attractor velocity add expression local
+		{
+			"<<2*(1-rand(2)),2*(1-rand(2)),2*(1-rand(2))>>" 20 20
+		}
+		confetti_particleShape2FrameIdxExpD attractor frameIdx add expression local
+		{
+			"0.13" 20 20
+		}
+		gravityField1 gravity
+	}
+}

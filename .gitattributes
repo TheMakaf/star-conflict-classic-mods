@@ -1,0 +1,2 @@
+# Files stay byte-exact: the launcher checks mod files by SHA-256 (game files are cp1251 + CRLF).
+* -text

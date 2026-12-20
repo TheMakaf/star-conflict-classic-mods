@@ -1,0 +1,1267 @@
+Texture
+{
+	name		"level_s1550_pve_bigship_building"
+	fileName	"ui\textures\loading_back\s1550_pve_bigship_building"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_pve_asteroid_building"
+	fileName	"ui\textures\loading_back\s1550_pve_asteroid_building"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_pve_capture_repairbase"
+	fileName	"ui\textures\loading_back\s1550_pve_capture"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_tutorial"
+	fileName	"ui\textures\loading_back\s1550_tutorial"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_tutorial2"
+	fileName	"ui\textures\loading_back\s1550_tutorial"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1515_piratebay"
+	fileName	"ui\textures\loading_back\s1515_piratebay"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s8256_thar_threshold"
+	fileName	"ui\textures\loading_back\s8256_thar_threshold"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s8256_thar_barrierdebris"
+	fileName	"ui\textures\loading_back\s8256_thar_barrierdebris"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s8256_thar_lavastone"
+	fileName	"ui\textures\loading_back\s8256_thar_lavastone"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1338_pandora_dreadnwreck"
+	fileName	"ui\textures\loading_back\s1338_pandora_dreadnwreck"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1338_pandora_anomaly"
+	fileName	"ui\textures\loading_back\s1338_pandora_anomaly"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1420_ceres3_northmsite"
+	fileName	"ui\textures\loading_back\s1420_ceres3_northmsite"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1420_ceres3_asteroidcity"
+	fileName	"ui\textures\loading_back\s1420_ceres3_asteroidcity"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1340_thar_aliendebris13"
+	fileName	"ui\textures\loading_back\s1340_thar_aliendebris13"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1340_thar_gasgiant"
+	fileName	"ui\textures\loading_back\s1340_thar_gasgiant"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1338_devilsjaw"
+	fileName	"ui\textures\loading_back\s1338_devilsjaw"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1340_aliendestsatation"
+	fileName	"ui\textures\loading_back\s1340_aliendestsatation"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1347_geostation"
+	fileName	"ui\textures\loading_back\s1347_geostation"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1347_livestation"
+	fileName	"ui\textures\loading_back\s1347_livestation"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_jericho_start"
+	fileName	"ui\textures\loading_back\ow_jericho_start"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_fed_start"
+	fileName	"ui\textures\loading_back\ow_fed_start"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_empire_start"
+	fileName	"ui\textures\loading_back\ow_empire_start"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mm_empire"
+	fileName	"ui\textures\loading_back\ow_empire_start"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mm_jericho"
+	fileName	"ui\textures\loading_back\ow_jericho_start"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mm_federation"
+	fileName	"ui\textures\loading_back\ow_fed_start"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_fed_nalnifan_station"
+	fileName	"ui\textures\loading_back\hangar_federation"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_jericho_isid_station"
+	fileName	"ui\textures\loading_back\hangar_jericho"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_empire_ilay_station"
+	fileName	"ui\textures\loading_back\hangar_empire"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_empire_sirus_debrissite"
+	fileName	"ui\textures\loading_back\empire_sirus_debrissite"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s8256_thar_concourse"
+	fileName	"ui\textures\loading_back\s8256_thar_concourse"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_jericho_base"
+	fileName	"ui\textures\loading_back\pve_jericho_base"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_openworld_pvp_test"
+	fileName	"ui\textures\loading_back\openworld_pvp_test"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1340_tdm_test_map"
+	fileName	"ui\textures\loading_back\s1340_tdm_test_map"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1340_tdm_test_map_mini"
+	fileName	"ui\textures\loading_back\s1340_tdm_test_map_mini"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_precursor_zona_1"
+	fileName	"ui\textures\loading_back\level_precursor_zona_1"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s8256_thar_ancientcomplex"
+	fileName	"ui\textures\loading_back\level_s8256_thar_ancientcomplex"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_da_prototype"
+	fileName	"ui\textures\loading_back\level_da_prototype"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_frozen_station"
+	fileName	"ui\textures\loading_back\level_pve_frozen_station"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map_01"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map_01"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map_02"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map_02"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map_03"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map_03"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map_04"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map_04"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map_05"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map_05"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_dreadnoughtbattle_map_06"
+	fileName	"ui\textures\loading_back\level_dreadnoughtbattle_map"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_precursor_zona_2"
+	fileName	"ui\textures\loading_back\level_precursor_zona_2"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_precursor_zona_3"
+	fileName	"ui\textures\loading_back\level_precursor_zona_3"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_desttown"
+	fileName	"ui\textures\loading_back\level_desttown"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_planet_war"
+	fileName	"ui\textures\loading_back\level_planet_war"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1347_smallstation"
+	fileName	"ui\textures\loading_back\level_s1347_smallstation"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_wave_nalnifan_gate_lumen"
+	fileName	"ui\textures\loading_back\level_pve_wave_nalnifan_gate_lumen"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_bigship_newbie_mission"
+	fileName	"ui\textures\loading_back\s1550_pve_bigship_building"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_raid_waterharvest"
+	fileName	"ui\textures\loading_back\level_pve_raid_waterharvest"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1340_thar_alienruins"
+	fileName	"ui\textures\loading_back\level_s1340_thar_alienruins"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_nalnifan_gate_carib"
+	fileName	"ui\textures\loading_back\level_nalnifan_gate_carib"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_sirus_debrissite"
+	fileName	"ui\textures\loading_back\level_sirus_debrissite"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_lumen_constructionsite"
+	fileName	"ui\textures\loading_back\level_lumen_constructionsite"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_wave_planet_war"
+	fileName	"ui\textures\loading_back\level_planet_war"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_planet_war_7"
+	fileName	"ui\textures\loading_back\level_planet_war_7"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pvp_transstance"
+	fileName	"ui\textures\loading_back\level_pvp_transstance"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pvp_omega"
+	fileName	"ui\textures\loading_back\level_pvp_omega"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_da_deathstar"
+	fileName	"ui\textures\loading_back\da_deathstar"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mm_alidium"
+	fileName	"ui\textures\loading_back\level_mm_alidium"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_precursor_zona_3"
+	fileName	"ui\textures\loading_back\level_undock_precursor_zona_3"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_pve_bigship_building_2_scenario"
+	fileName	"ui\textures\loading_back\s1550_pve_bigship_building_scenario"
+	rect		"0 -1 1280 720"
+}
+
+Texture
+{
+	name		"level_s1550_pve_bigship_building_2"
+	fileName	"ui\textures\loading_back\s1550_pve_bigship_building_scenario"
+	rect		"0 -1 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_emp_rock_guard_e_ow"
+	fileName	"ui\textures\loading_back\hub_emp_rock_guard_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_hub_emp_rock_guard_e_ow"
+	fileName	"ui\textures\loading_back\hub_emp_rock_guard_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_wreck_emp_rock_02_r_ow"
+	fileName	"ui\textures\loading_back\wreck_emp_rock_02_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsbig_emp_rock_wardenhub_e_ow"
+	fileName	"ui\textures\loading_back\ruinsbig_emp_rock_wardenhub_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_oreprocessing_emp_iridium_mobile_e_ow"
+	fileName	"ui\textures\loading_back\oreprocessing_emp_iridium_mobile_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_wreck_generic_rock_01_u_ow"
+	fileName	"ui\textures\loading_back\wreck_generic_rock_01_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_wreck_generic_rock_03_r_ow"
+	fileName	"ui\textures\loading_back\wreck_generic_rock_03_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_02_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_02_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_01_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_01_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_service_emp_rock_01_u_ow"
+	fileName	"ui\textures\loading_back\service_emp_rock_01_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsdread_emp_rock_01_r_ow"
+	fileName	"ui\textures\loading_back\ruinsdread_emp_rock_01_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruins_emp_rock_pharm_u_ow"
+	fileName	"ui\textures\loading_back\ruins_emp_rock_pharm_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_miners_emp_rock_01_e_ow"
+	fileName	"ui\textures\loading_back\miners_emp_rock_01_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_shipyard_emp_empty_blackwood_e_ow"
+	fileName	"ui\textures\loading_back\shipyard_emp_empty_blackwood_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsdread_emp_rock_captured_e_ow"
+	fileName	"ui\textures\loading_back\ruinsdread_emp_rock_captured_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_fed_rock_edem_l_ow"
+	fileName	"ui\textures\loading_back\hub_fed_rock_edem_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_hub_fed_rock_edem_l_ow"
+	fileName	"ui\textures\loading_back\hub_fed_rock_edem_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_docks_fed_rock_olimp_e_ow"
+	fileName	"ui\textures\loading_back\docks_fed_rock_olimp_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hangar_fed_rock_colony_e_ow"
+	fileName	"ui\textures\loading_back\hangar_fed_rock_colony_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_science_fed_rock_complex_e_ow"
+	fileName	"ui\textures\loading_back\science_fed_rock_complex_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_survey_fed_ice_olimp_e_ow"
+	fileName	"ui\textures\loading_back\survey_fed_ice_olimp_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_shipyard_fed_rock_waterharvest_e_ow"
+	fileName	"ui\textures\loading_back\shipyard_fed_rock_waterharvest_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_04_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_04_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_06_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_06_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_07_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_07_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_wreck_fed_rock_09_u_ow"
+	fileName	"ui\textures\loading_back\wreck_fed_rock_09_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_docks_fed_rock_03_r_ow"
+	fileName	"ui\textures\loading_back\docks_fed_rock_03_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinssmall_fed_rock_storage_u_ow"
+	fileName	"ui\textures\loading_back\ruinssmall_fed_rock_storage_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_miningstation_emp_rock_velorum_l_ow"
+	fileName	"ui\textures\loading_back\miningstation_emp_rock_velorum_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsdread_emp_ice_icebelt_l_ow"
+	fileName	"ui\textures\loading_back\ruinsdread_emp_ice_icebelt_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_science_fed_ice_illidium_l_ow"
+	fileName	"ui\textures\loading_back\science_fed_ice_illidium_l_ow"
+	rect		"0 -1 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_jer_rock_mendes_l_ow"
+	fileName	"ui\textures\loading_back\hub_jer_rock_mendes_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_undock_hub_jer_rock_mendes_l_ow"
+	fileName	"ui\textures\loading_back\hub_jer_rock_mendes_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mininggas_jer_rock_01_r_ow"
+	fileName	"ui\textures\loading_back\mininggas_jer_rock_01_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_survey_jer_rock_pallada_e_ow"
+	fileName	"ui\textures\loading_back\survey_jer_rock_pallada_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_storage_jer_rock_pallada_e_ow"
+	fileName	"ui\textures\loading_back\storage_jer_rock_pallada_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruins_jer_rock_station_u_ow"
+	fileName	"ui\textures\loading_back\ruins_jer_rock_station_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_jer_rock_terramorph_e_ow"
+	fileName	"ui\textures\loading_back\hub_jer_rock_terramorph_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_science_jer_rock_pallada_e_ow"
+	fileName	"ui\textures\loading_back\science_jer_rock_pallada_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruins_jer_rock_pharm_u_ow"
+	fileName	"ui\textures\loading_back\ruins_jer_rock_pharm_u_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_08_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_08_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_asteroids_wild_rock_09_c_ow"
+	fileName	"ui\textures\loading_back\asteroids_wild_rock_09_c_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinssmall_jer_rock_storage_e_ow"
+	fileName	"ui\textures\loading_back\ruinssmall_jer_rock_storage_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinssmall_jer_rock_storage03_e_ow"
+	fileName	"ui\textures\loading_back\ruinssmall_jer_rock_storage03_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mininghub_jer_lava_crimson_l_ow"
+	fileName	"ui\textures\loading_back\mininghub_jer_lava_crimson_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_transit_emp_rock_frontier_e_ow"
+	fileName	"ui\textures\loading_back\transit_emp_rock_frontier_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_transit_fed_rock_frontier_e_ow"
+	fileName	"ui\textures\loading_back\transit_fed_rock_frontier_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mininghub_jer_rock_frontier_e_ow"
+	fileName	"ui\textures\loading_back\mininghub_jer_rock_frontier_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_pirate_empty_muerto_l_ow"
+	fileName	"ui\textures\loading_back\hub_pirate_empty_muerto_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_crystal_iridium_otherworld_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_crystal_iridium_otherworld_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_crystal_iridium_invertor_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_crystal_iridium_invertor_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_crystal_iridium_leviathan_l_ow"
+	fileName	"ui\textures\loading_back\hub_crystal_iridium_leviathan_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_empty_platform03_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_empty_platform03_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsbig_expanse_empty_tube_l_ow"
+	fileName	"ui\textures\loading_back\ruinsbig_expanse_empty_tube_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_iridium_spheres_l_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_iridium_spheres_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_rock_lavastone_l_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_rock_lavastone_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_rock_barrier_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_rock_barrier_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_rock_tower_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_rock_tower_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_ice_platform_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_ice_platform_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinssmall_emp_lava_expedition_r_ow"
+	fileName	"ui\textures\loading_back\ruinssmall_emp_lava_expedition_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_anomalyhot_wild_lava_pandora_l_ow"
+	fileName	"ui\textures\loading_back\anomalyhot_wild_lava_pandora_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_stone_devilsjaw_l_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_stone_devilsjaw_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_precursor_lava_platform02_r_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_precursor_lava_platform02_r_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_emp_rock_avanpost_e_ow"
+	fileName	"ui\textures\loading_back\hub_emp_rock_avanpost_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_miners_fed_rock_01_l_ow"
+	fileName	"ui\textures\loading_back\miners_fed_rock_01_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_mininghub_fed_rock_01_l_ow"
+	fileName	"ui\textures\loading_back\mininghub_fed_rock_01_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_factory_emp_iridium_alpha_l_ow"
+	fileName	"ui\textures\loading_back\factory_emp_iridium_alpha_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsbig_jer_empty_monolith_l_ow"
+	fileName	"ui\textures\loading_back\ruinsbig_jer_empty_monolith_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_factory_emp_rock_planetwar_l_ow"
+	fileName	"ui\textures\loading_back\factory_emp_rock_planetwar_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_hub_emp_rock_northstar_l_ow"
+	fileName	"ui\textures\loading_back\hub_emp_rock_northstar_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_ruinsalien_crystal_empty_temple_l_ow"
+	fileName	"ui\textures\loading_back\ruinsalien_crystal_empty_temple_l_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_precursor_zona_5"
+	fileName	"ui\textures\loading_back\level_precursor_zona_3"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_excavation_elyd_empty_bion_l_ow"
+	fileName	"ui\textures\loading_back\level_ow_bion"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_excavation_elyd_empty_lunar_l_ow"
+	fileName	"ui\textures\loading_back\level_ow_lunar"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_excavation_elyd_empty_bion_l_pvp"
+	fileName	"ui\textures\loading_back\level_ow_bion"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_excavation_elyd_empty_lunar_l_pvp"
+	fileName	"ui\textures\loading_back\level_ow_lunar"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_desttown"
+	fileName	"ui\textures\loading_back\pve_desttown"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_football"
+	fileName	"ui\textures\loading_back\football"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_allidium_yard"
+	fileName	"ui\textures\loading_back\allidium_yard"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_asteroids_sattelite"
+	fileName	"ui\textures\loading_back\asteroids_sattelite"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_pvp_fed_test_map"
+	fileName	"ui\textures\loading_back\pvp_fed_test_map"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_pve_transit_emp_rock_frontier"
+	fileName	"ui\textures\loading_back\level_pve_transit_emp_rock_frontier"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_empire_ilay_clanbigship"
+	fileName	"ui\textures\loading_back\empire_ilay_clanbigship"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_fed_nalnifan_clanbigship"
+	fileName	"ui\textures\loading_back\fed_nalnifan_clanbigship"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_jericho_isid_clanbigship"
+	fileName	"ui\textures\loading_back\jericho_isid_clanbigship"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_pve_raid"
+	fileName	"ui\textures\loading_back\oreprocessing_emp_iridium_mobile_e_ow"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_s8256_pve_raid_planetoid"
+	fileName	"ui\textures\loading_back\s8256_pve_raid_planetoid"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_tutorial_leviathan"
+	fileName	"ui\textures\loading_back\tutorial_leviathan"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_s1338_hg_pandora_anomaly"
+	fileName	"ui\textures\loading_back\s1338_hg_pandora_anomaly"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_pve_temple_of_last_hope"
+	fileName	"ui\textures\loading_back\level_pve_temple_of_last_hope"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_dreamland_l_ow"
+	fileName	"ui\textures\loading_back\factory_pirate_dreamland_l_ow"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_service_emp_empty_smallstation_u_ow"
+	fileName	"ui\textures\loading_back\level_s1347_smallstation"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_miners_emp_transstance_r_ow"
+	fileName	"ui\textures\loading_back\level_pvp_transstance"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_oreprocessing_fed_empty_omega_c_ow"
+	fileName	"ui\textures\loading_back\level_pvp_omega"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_shipyard_allidium_empty_yard_e_ow"
+	fileName	"ui\textures\loading_back\allidium_yard"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_science_precursor_empty_deathstar_e_ow"
+	fileName	"ui\textures\loading_back\da_deathstar"
+	rect		"0 0 1280 720"
+}
+
+Texture
+{
+	name		"level_science_fed_empty_terminal_u_ow"
+	fileName	"ui\textures\loading_back\pvp_fed_test_map"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_miners_emp_rock_sattelite_r_ow"
+	fileName	"ui\textures\loading_back\asteroids_sattelite"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_oreprocessing_jer_rock_temple_r_ow"
+	fileName	"ui\textures\loading_back\level_pve_temple_of_last_hope"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_the_fort"
+	fileName	"ui\textures\loading_back\the_fort"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_spyglass"
+	fileName	"ui\textures\loading_back\spyglass"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_skeleton_island"
+	fileName	"ui\textures\loading_back\skeleton_island"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_northern_berth"
+	fileName	"ui\textures\loading_back\northern_berth"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_foul_ground"
+	fileName	"ui\textures\loading_back\foul_ground"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_captain_kidds_berth"
+	fileName	"ui\textures\loading_back\captain_kidds_berth"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_paper_airplanes"
+	fileName	"ui\textures\loading_back\paper_airplanes"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_captain_kidds_berth_l_ow"
+	fileName	"ui\textures\loading_back\captain_kidds_berth"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_foul_ground_l_ow"
+	fileName	"ui\textures\loading_back\foul_ground"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_northern_berth_l_ow"
+	fileName	"ui\textures\loading_back\northern_berth"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_skeleton_island_l_ow"
+	fileName	"ui\textures\loading_back\skeleton_island"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_spyglass_l_ow"
+	fileName	"ui\textures\loading_back\spyglass"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_factory_pirate_the_fort_l_ow"
+	fileName	"ui\textures\loading_back\the_fort"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_pve_rescue_pirates_base"
+	fileName	"ui\textures\loading_back\level_pve_rescue_pirates_base"
+	rect		"0 0 1920 1080"
+}
+
+Texture
+{
+	name		"level_pve_stealth"
+	fileName	"ui\textures\loading_back\level_pve_stealth"
+	rect		"0 0 1920 1080"
+}
+
+
+Texture
+{
+	name		"level_mainmenu_christmas"
+	fileName	"ui\textures\loading_back\level_mainmenu_christmas"
+	rect		"0 0 1920 1080"
+}

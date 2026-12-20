@@ -1,0 +1,3564 @@
+Texture
+{
+	name		"clan_1"
+	fileName	"ui\textures\interation_2\medal_icon"
+	rect		"188 378 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_jericho_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_jericho_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_jericho_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_jericho_4"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 1 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_imperium_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_imperium_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 37 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_imperium_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_imperium_4"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 37 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_federation_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 71 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_federation_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 71 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_federation_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_federation_4"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 71 33 33"
+}
+
+Texture
+{
+	name		"clan_icon_pirates_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_pirates_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_pirates_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_pirates_4"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_star"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_ship"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_radiation"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_sword"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_skull"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_canada"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_bulgaria"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_brazil"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_belarus"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_austria"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_germany"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_china"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_croatia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_cyprus"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_denmark"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_mexico"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_greece"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_italy"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_jamaica"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_japan"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_scotland"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_russia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_portugal"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_poland"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_norway"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_ukraine"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_uk"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_syria"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_sweden"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_usa"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_australia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_armenia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_africa"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_egypt"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_finland"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_france"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_kazakhstan"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_ireland"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_india"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_new_zealand"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_netherlands"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_spain"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_skull_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_empty"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"480 0 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_828"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_995"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_812"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_28"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_477"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_87"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_9"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_409"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_10"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_840"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_860"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_35"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1135"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_36"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1167"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_69"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_541"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_81"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_25"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 240 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_520"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 206 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_942"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 172 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_243"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 136 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_kid"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_targem"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_first_alliance"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_transparency"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 32 4 4"
+}
+
+Texture
+{
+	name		"clan_icon_corp665"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_christmas_sox"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_christmas_tree_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_864"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_534"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1531"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1583"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_794"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_973"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1256"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1201"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1225"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1439"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1232"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1320"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1063"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_41"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_888"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1484"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_46"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1307"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_32"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1639"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1188"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1311"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1327"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1556"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_772"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_878"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1621"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1354"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_789"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1472"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1520"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_278"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"307 309 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1753"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1749"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2001"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"206 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1010"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1662"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1792"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_910"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"273 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1893"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"273 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1264"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1634"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1274"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_331"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"343 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1534"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_243_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_742"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 276 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_917"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_946"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_978"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1206"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_slovenia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 409 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_953"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1867"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1027"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2113"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1672"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"341 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_dreadnote"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"409 72 44 18"
+}
+
+Texture
+{
+	name		"clan_icon_id_2369"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1833"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 309 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_dreadnote_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"409 54 44 18"
+}
+
+Texture
+{
+	name		"clan_icon_fl_tunisia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 172 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_saudi_arabia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 138 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_arab_emirates"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 69 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_arab_morocco"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_libya"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 35 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_hungary"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 1 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_algeria"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 1 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_dreadnote_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"409 35 44 18"
+}
+
+Texture
+{
+	name		"clan_icon_id_1411"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2367"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2399"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_78"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 208 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_973_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 242 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1381"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 275 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1541"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2325"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2436"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_74"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_910_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"409 443 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1444"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 477 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1733"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 477 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1817"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"443 443 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1839"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1929"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"443 375 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2047"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2110"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2144"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2210"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2266"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"443 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2437"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2000"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2395"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1442"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"477 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1736"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"477 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2328"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"477 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_czech_republic"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 1 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1718"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1072"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_philippines"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_97"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 273 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2462"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_911"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1787"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1768"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1988"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2166"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2270"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2310"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2324"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2315"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2523"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1955"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2647"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2744"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2404"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2756"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2541"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1581"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1892"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1983"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 377 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2053"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 411 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2208"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2224"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2426"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2437_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2516"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2770"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2803"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 341 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2808"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 308 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2820"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 274 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2874"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_peru"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_azeybardzhan"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_841"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2150"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2302"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2705"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 37 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2935"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 3 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2827"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2706"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 37 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_838"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1930"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"578 34 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1931"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 70 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1998"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2009"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2762"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2856"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 241 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2857"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 275 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2926"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 309 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2940"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 342 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2974"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3017"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_24"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2105"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"580 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2952"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"612 2 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_97_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"612 36 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_618"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"612 73 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_696"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"612 105 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_995_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 140 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1634_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"613 241 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1716"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 275 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2000_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"613 308 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2031"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 341 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2436_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 376 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1072_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"684 69 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1768_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"687 140 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2078"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"688 346 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2281"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"688 379 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2437_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2499"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 445 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2666"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"687 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2762_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 478 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2799"
+	fileName	"ui\textures\corp\rdm"
+	rect		"0 0 64 64"
+}
+
+Texture
+{
+	name		"clan_icon_id_2823"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"647 4 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3122"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"652 410 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2837"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"647 72 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2875"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"689 446 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2900"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 105 32 33"
+}
+
+Texture
+{
+	name		"clan_icon_id_2926_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 139 32 33"
+}
+
+Texture
+{
+	name		"clan_icon_id_2928"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 174 31 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2936"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 208 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2940_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 241 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2973"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"650 275 31 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3078"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"650 307 33 34"
+}
+
+Texture
+{
+	name		"clan_icon_id_3083"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"649 342 34 34"
+}
+
+Texture
+{
+	name		"clan_icon_id_3116"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"652 377 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3135"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"689 415 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3138"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"650 444 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3145"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"650 477 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3175"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"689 311 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3204"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"681 4 34 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3219"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"681 37 34 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3303"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"686 104 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1561"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"614 207 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1027_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"613 174 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2857_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"685 243 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2310_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"684 208 35 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_226"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"690 478 33 33"
+}
+
+Texture
+{
+	name		"clan_icon_id_1692"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"716 4 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1700"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"761 379 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2006"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"721 68 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2145"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"760 279 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2543"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"722 36 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2824"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"723 139 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2462_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"723 103 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2857_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	blackBorder	1
+	rect		"761 140 31 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2869"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"724 173 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2924"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"762 414 31 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2968"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"722 208 35 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3048"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"645 37 35 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3064"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"722 242 35 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3115"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"722 277 35 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3145_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"724 311 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3232"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"725 343 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3245"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"725 380 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3276"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"724 413 34 34"
+}
+
+Texture
+{
+	name		"clan_icon_id_3307"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"726 448 31 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3345"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"756 3 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3351"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"757 36 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3357"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"758 71 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3364"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"759 106 34 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3365"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"760 175 32 33"
+}
+
+Texture
+{
+	name		"clan_icon_id_3367"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"760 211 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3404"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"726 480 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3440"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"759 246 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3447"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"762 312 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1561_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"763 449 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2499_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"763 480 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_fl_england"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"762 342 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3493"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"795 1 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3531"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"794 37 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1581_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"795 72 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2325_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"795 108 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3137"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 143 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3595"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 177 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_97_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 213 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3446"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 248 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_1966"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"797 280 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3478"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"795 312 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3513"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 347 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3521"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 381 30 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3362"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"798 416 28 29"
+}
+
+Texture
+{
+	name		"clan_icon_id_2210_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"798 447 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2312"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"829 3 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3497"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"829 37 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1768_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"831 155 33 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_colombia"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"829 71 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_fl_hksar"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"829 104 32 28"
+}
+
+Texture
+{
+	name		"clan_icon_fl_turkey"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"830 132 32 24"
+}
+
+Texture
+{
+	name		"clan_icon_id_1634_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"597 513 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_97_4"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"102 516 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2315_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"731 514 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2874_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 553 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_841_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"763 516 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2940_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"103 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2499_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"698 515 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3078_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"833 514 33 34"
+}
+
+Texture
+{
+	name		"clan_icon_id_3116_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 553 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3175_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"371 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3245_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"166 516 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3365_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"237 551 32 33"
+}
+
+Texture
+{
+	name		"clan_icon_id_3446_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"133 516 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3235"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 516 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3437"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 516 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2569"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"69 516 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3561"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"199 516 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3114"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"232 516 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3781"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"264 515 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3418"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"299 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3778"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"334 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2863"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"367 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2961"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"400 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3375"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"433 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_1723"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"466 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3667"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"499 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2819"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"532 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3238"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"563 514 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_2860"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"632 513 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3603"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"665 515 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3636"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"797 516 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2493"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3071"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"136 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3449"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"170 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3605"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"204 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2706_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"270 551 32 33"
+}
+
+Texture
+{
+	name		"clan_icon_id_3739"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"303 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3098"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"337 553 32 32"
+}
+
+Texture
+{
+	name		"default_clan_ico"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"1 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3603_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"547 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3779"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"412 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3745"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"445 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4246"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"480 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3783"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"514 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3857"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"582 553 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3886"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"615 553 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_841_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"647 552 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3446_3"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"681 554 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3933"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"714 554 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3939"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"748 554 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3474"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"780 553 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_1723_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"818 553 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3778_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"855 553 32 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_3971"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"36 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3478_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"70 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3994"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4021"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4028"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3967"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"204 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3975"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"240 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3713"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4017"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2770_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"342 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4175"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4180"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"410 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3948"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"445 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4072"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"479 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3667_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2283"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"547 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4230"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"581 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4060"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"615 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4273"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"649 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2211"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"682 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4177"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"715 590 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4299"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"749 590 31 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3521_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"782 590 31 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3515"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"819 589 31 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3350"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 626 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4607"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"35 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3573"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"69 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2284"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3951"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"137 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2974_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"171 624 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4471"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"205 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4523"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"239 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4543"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4180_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 626 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3857_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"341 626 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4721"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"375 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4347"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"411 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2448"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 626 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4602"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"478 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3902"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"512 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4503"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"546 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4380"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"581 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4836"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"615 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4860"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3839"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"682 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4935"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"715 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4909"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"748 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4505"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"782 626 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4986"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"817 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4650"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"855 625 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4844"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"1 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2842"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"34 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3728"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"69 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3565"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4822"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4825"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"172 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4865"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"205 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4955"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"239 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3566"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 658 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3783_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"308 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2974_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"341 658 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3783_2"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_3850"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"411 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4060_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"444 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4209"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"479 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4324"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"513 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4892"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"547 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4900"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"581 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5108"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"615 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5184"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5221_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"682 660 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5240"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"715 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5253"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"747 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5261"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"782 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5241"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"2 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2803_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"35 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4801"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"69 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5192"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5442"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"138 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5017"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"171 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5395"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"205 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4498"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"239 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4891"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"274 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5291"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"307 694 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5366"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"547 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5276"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"513 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5204"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"479 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5468"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"581 692 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4498_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"376 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2867"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"411 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_4365"
+	fileName	"ui\textures\corp\furry"
+	rect		"0 0 64 64"
+}
+
+Texture
+{
+	name		"clan_icon_id_5119"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"445 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5689"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"615 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5702"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"648 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5759"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"682 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5774"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"714 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5778"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"746 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5701"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"796 481 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5951"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"830 480 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_1573"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"832 448 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5248"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"866 447 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5518"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"867 515 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5798"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"855 589 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5861"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"855 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_6083"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"819 659 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5970"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"782 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_5468_1"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"819 693 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_6181"
+	fileName	"ui\textures\corp\admin"
+	rect		"0 0 64 64"
+}
+
+Texture
+{
+	name		"clan_icon_id_4846"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"830 188 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_6021"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"830 223 33 31"
+}
+
+Texture
+{
+	name		"clan_icon_id_6114"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"1 726 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_6140"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"35 727 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_2987"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"69 727 32 32"
+}
+
+Texture
+{
+	name		"clan_icon_id_6153"
+	fileName	"ui\textures\interation_2\icon_clans"
+	rect		"104 727 32 32"
+}
+

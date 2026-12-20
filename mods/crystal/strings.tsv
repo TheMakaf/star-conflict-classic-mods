@@ -1,0 +1,35 @@
+# strings.pak changes of the crystal mod (invasion rework, INVASION_LIVE.md). Build:
+#   python tools/strings_pak_set.py --tsv launcher/mods/crystal/strings.tsv <stock strings.pak> launcher/mods/crystal/data/strings.pak
+# lang<TAB>key<TAB>text; the stock "green war" messages (ScriptsServer NotifyEventStateChanged, unused on our server)
+# carry the invasion news to every player online; without the launcher players see the stock "Cybers" wording.
+ru	FreeSpaceInvasionStart	Внимание! Рой кристаллидов атакует сектор!
+en	FreeSpaceInvasionStart	Warning! The crystallid swarm is attacking the sector!
+ru	ow_GREEN_PRE_EXPANSION_start	Кристаллиды основали базу в секторе «$zone_name$»! Пока она стоит, рой атакует соседние сектора.
+en	ow_GREEN_PRE_EXPANSION_start	The crystallids have set up a base in “$zone_name$”! While it stands, the swarm attacks the nearby sectors.
+ru	ow_GREEN_EXPANSION_start	Рой кристаллидов атакует сектор «$zone_name$»!
+en	ow_GREEN_EXPANSION_start	The crystallid swarm is attacking “$zone_name$”!
+ru	ow_GREEN_EXPANSION_periodic	Кристаллиды продолжают атаку сектора «$zone_name$», прогресс захвата $param$%.
+en	ow_GREEN_EXPANSION_periodic	The crystallids keep attacking “$zone_name$”, capture progress $param$%.
+ru	ow_GREEN_EXPANSION_win	Атаку не отбили вовремя: кристаллиды захватили сектор «$zone_name$».
+en	ow_GREEN_EXPANSION_win	The attack was not repelled in time: the crystallids have captured “$zone_name$”.
+ru	ow_GREEN_EXPANSION_lose	Сектор «$zone_name$» зачищен: кристаллиды выбиты!
+en	ow_GREEN_EXPANSION_lose	“$zone_name$” is cleared: the crystallids have been driven out!
+# Meat Grinder ammo quests (group SC_GRINDER_AMMO, quests 912-914): new keys, --add
+ru	quest_SC_GRINDER_AMMO_RAIL_name	Мясорубка: Бронебойные снаряды
+en	quest_SC_GRINDER_AMMO_RAIL_name	Meat Grinder: Armour-piercing rounds
+ru	quest_SC_GRINDER_AMMO_RAIL_task	Одержите победу в «Мясорубке».
+en	quest_SC_GRINDER_AMMO_RAIL_task	Win a Meat Grinder battle.
+ru	quest_SC_GRINDER_AMMO_RAIL_task_short	Победа в «Мясорубке»: $current$/$target$
+en	quest_SC_GRINDER_AMMO_RAIL_task_short	Meat Grinder win: $current$/$target$
+ru	quest_SC_GRINDER_AMMO_LASER_name	Мясорубка: Система линз
+en	quest_SC_GRINDER_AMMO_LASER_name	Meat Grinder: Lens system
+ru	quest_SC_GRINDER_AMMO_LASER_task	Одержите победу в «Мясорубке».
+en	quest_SC_GRINDER_AMMO_LASER_task	Win a Meat Grinder battle.
+ru	quest_SC_GRINDER_AMMO_LASER_task_short	Победа в «Мясорубке»: $current$/$target$
+en	quest_SC_GRINDER_AMMO_LASER_task_short	Meat Grinder win: $current$/$target$
+ru	quest_SC_GRINDER_AMMO_PLASMA_name	Мясорубка: Усиленные заряды
+en	quest_SC_GRINDER_AMMO_PLASMA_name	Meat Grinder: Reinforced charges
+ru	quest_SC_GRINDER_AMMO_PLASMA_task	Одержите победу в «Мясорубке».
+en	quest_SC_GRINDER_AMMO_PLASMA_task	Win a Meat Grinder battle.
+ru	quest_SC_GRINDER_AMMO_PLASMA_task_short	Победа в «Мясорубке»: $current$/$target$
+en	quest_SC_GRINDER_AMMO_PLASMA_task_short	Meat Grinder win: $current$/$target$
