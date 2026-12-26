@@ -371,8 +371,8 @@ Def.Ship_Leviathan_H =
 	cant_be_bought					= true,
 	premiumPrice					= 999999,
 	
-	hull_health						= 705000, -- unofficial server (owner 2026-12-26): stock total 1410000 split evenly; was 1200000; 	-- unofficial server: New Year, owner 2026-12-26: back to stock (owner 2026-11-13: 2 M) (stock 2000000*0.60)--200000*2.5,
-	shield_max						= 705000, -- unofficial server (owner 2026-12-26): stock total 1410000 split evenly; was 700000;  -- unofficial server: New Year, owner 2026-12-26: 800000 -> 700000 (owner 2026-12-10, Wraith rebalance): stock 350000*0.60 = 210000;--35000*2.5,
+	hull_health						= 1200000, -- unofficial server (owner 2026-12-26): 1.2 M hull + 1.2 M shield, a bit tougher than the Predator; was 1200000; 	-- unofficial server: New Year, owner 2026-12-26: back to stock (owner 2026-11-13: 2 M) (stock 2000000*0.60)--200000*2.5,
+	shield_max						= 1200000, -- unofficial server (owner 2026-12-26): 1.2 M hull + 1.2 M shield, a bit tougher than the Predator; was 700000;  -- unofficial server: New Year, owner 2026-12-26: 800000 -> 700000 (owner 2026-12-10, Wraith rebalance): stock 350000*0.60 = 210000;--35000*2.5,
 	hull_health_mul					= 0,
 	shield_max_mul					= 0,
 	
