@@ -251,8 +251,8 @@ Def.Ship_Leviathan_L =
 	cant_be_bought					= true,
 	premiumPrice					= 999999,
 	
-	hull_health						= 1700000*0.72*1.2,--200000*2,
-	shield_max						= 600000, -- unofficial server (owner 2026-12-10, Wraith rebalance): stock 300000*0.72*1.2 = 259200;--35000*2,
+	hull_health						= 864000, -- unofficial server (owner 2026-12-26): stock total 1728000 split evenly; was 1700000*0.72*1.2; --200000*2,
+	shield_max						= 864000, -- unofficial server (owner 2026-12-26): stock total 1728000 split evenly; was 350000;  -- unofficial server: New Year, owner 2026-12-26: 600000 -> 350000 (owner 2026-12-10, Wraith rebalance): stock 300000*0.72*1.2 = 259200;--35000*2,
 	hull_health_mul					= 0,
 	shield_max_mul					= 0,
 	
@@ -371,8 +371,8 @@ Def.Ship_Leviathan_H =
 	cant_be_bought					= true,
 	premiumPrice					= 999999,
 	
-	hull_health						= 2000000,	-- unofficial server (owner 2026-11-13): 2 M (stock 2000000*0.60)--200000*2.5,
-	shield_max						= 800000, -- unofficial server (owner 2026-12-10, Wraith rebalance): stock 350000*0.60 = 210000;--35000*2.5,
+	hull_health						= 705000, -- unofficial server (owner 2026-12-26): stock total 1410000 split evenly; was 1200000; 	-- unofficial server: New Year, owner 2026-12-26: back to stock (owner 2026-11-13: 2 M) (stock 2000000*0.60)--200000*2.5,
+	shield_max						= 705000, -- unofficial server (owner 2026-12-26): stock total 1410000 split evenly; was 700000;  -- unofficial server: New Year, owner 2026-12-26: 800000 -> 700000 (owner 2026-12-10, Wraith rebalance): stock 350000*0.60 = 210000;--35000*2.5,
 	hull_health_mul					= 0,
 	shield_max_mul					= 0,
 	
@@ -562,7 +562,7 @@ Def.Weapon_AlienGun_Prec =
 	-- unofficial server (owner 2026-12-11, Eisidisi: "the devs swapped the guns"): the Predator now fires the Hunter's stock
 	-- gun (alternating barrels, Projectile_AlienGun2 boss rocket, strong homing, ag2 sound); item, icon and ship lock unchanged
 	cycle_barrels						= true,	-- unofficial server (2026-12-11): stock false (both barrels at once)
-	damage_emp							= 10000,	-- unofficial server (owner 2026-12-11, Eisidisi: numbers follow the gun): stock 2100; x2 vs destroyers kept
+	damage_emp							= 8500,	-- unofficial server: New Year, owner 2026-12-26: 10000 -> 8500 (owner 2026-12-11, Eisidisi: numbers follow the gun): stock 2100; x2 vs destroyers kept
 	fire_rate							= 20,	-- unofficial server (owner 2026-12-11, Eisidisi): stock 30; with cycle_barrels the 2 Predator barrels fire 40 per minute
 	signature_huge_damage_mul			= 1,	-- unofficial server (owner 2026-11-27): +100 % vs destroyers (like the Huge Killer ammo 0.3)
 	
@@ -592,7 +592,7 @@ Def.Weapon_AlienGun2_Prec =
 	-- unofficial server (owner 2026-12-11, Eisidisi): the Hunter now fires the Predator's stock gun (all barrels at once,
 	-- Projectile_AlienGun nanobot shot, weak homing, ag sound); item, icon and ship lock unchanged
 	cycle_barrels						= false,	-- unofficial server (2026-12-11): stock true
-	damage_emp							= 3900,	-- unofficial server (owner 2026-12-11, Eisidisi: numbers follow the gun): stock 4000 (22500 from 2026-11-27, stock again 2026-12-10)
+	damage_emp							= 3300,	-- unofficial server: New Year, owner 2026-12-26: 3900 -> 3300 (owner 2026-12-11, Eisidisi: numbers follow the gun): stock 4000 (22500 from 2026-11-27, stock again 2026-12-10)
 	fire_rate							= 120,	-- unofficial server (owner 2026-12-11, Eisidisi): stock 20
 	
 	signature_huge_damage_mul			= 1,	-- unofficial server (owner 2026-11-27, kept 2026-12-10): +100 % vs destroyers (like the Huge Killer ammo 0.3)
@@ -2530,7 +2530,7 @@ Def.Module_Pulsar_Prec_H =
 	class								= "ActiveModule",
 	in_editor							= false,
 
-	cooldown 							= 60, -- unofficial server: owner 2026-12-16 (LEVIATHAN_MODULES.md "Моё") 13 -> 60
+	cooldown 							= 180, -- unofficial server: New Year, owner 2026-12-26: 60 -> 180; owner 2026-12-16 (LEVIATHAN_MODULES.md "Моё") 13 -> 60
 	energy_cost							= 100,
 	spell								= "Spell_Pulsar_Prec_H",
 	
@@ -2554,7 +2554,7 @@ Spell.Spell_Pulsar_Prec_H =
 		relationship = ai.SpellTargetRelationship.ENEMY,
 		area = ai.SpellTargetArea.AROUND,
 	},
-	aura_range							= 3000, -- unofficial server: owner 2026-12-16 (LEVIATHAN_MODULES.md "Моё") 150 -> 3000 (30 km)
+	aura_range							= 500, -- unofficial server: New Year, owner 2026-12-26: 30 -> 5 km; owner 2026-12-16 (LEVIATHAN_MODULES.md "Моё") 150 -> 3000 (30 km)
 	
 	duration 							= 12,
 	period 								= 1,
