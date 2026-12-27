@@ -1779,11 +1779,6 @@ function UI.ShipTooltipWnd:UpdateEliteDesc()
 		end
 	end
 
-	-- unofficial server: maxed ships earn single ship exp and a doubled free-synergy share (synergy plan B)
-	if bElite or bPremium then
-		freeSynergy = freeSynergy * 2
-	end
-
 	strFreeSynergy = UI:GetStringByName( "shipTooltip_generateFreeSynergy" )
 	strFreeSynergy = string.gsub( strFreeSynergy, "%$synergy%$", tostring( freeSynergy ) )
 
@@ -1804,7 +1799,7 @@ function UI.ShipTooltipWnd:UpdateEliteDesc()
 
 	-- строка о всей синергии
 
-	if false then	-- unofficial server: no x2 ship exp for maxed ships (synergy plan B)
+	if bElite then
 
 		local strSynergy = UI:GetStringByName( "shipTooltip_synergyBonus" )
 		strEliteDesc = string.format( "%s%s%s", strEliteDesc, strEliteDesc ~= "" and "|" or "", strSynergy )

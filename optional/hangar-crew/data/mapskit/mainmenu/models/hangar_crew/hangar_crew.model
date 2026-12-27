@@ -1,0 +1,37 @@
+mesh			hangar_crew
+skin default hangar_crew
+
+
+/////////////////////// idle ////////////////////////////
+
+anim hangar_crew_idle1
+{
+	file 				hangar_crew_idle1.anim
+	activity			IDLE  1
+	
+	blendTimeTo	IDLE 0.3
+}
+	 
+anim hangar_crew_idle2
+{
+	file 				hangar_crew_idle2.anim
+	activity			IDLE  1
+	
+	blendTimeTo	IDLE 0.3
+}
+
+anim hangar_crew_idle3
+{
+	file 				hangar_crew_idle3.anim
+	activity			IDLE  1
+	
+	blendTimeTo	IDLE 0.3
+}
+
+anim hangar_crew_idle4
+{
+	file 				hangar_crew_dance1.anim
+	activity			IDLE  1
+	
+	blendTimeTo	IDLE 0.3
+}

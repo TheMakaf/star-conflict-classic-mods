@@ -371,8 +371,8 @@ Def.Ship_Leviathan_H =
 	cant_be_bought					= true,
 	premiumPrice					= 999999,
 	
-	hull_health						= 1200000, -- unofficial server (owner 2026-12-26): 1.2 M hull + 1.2 M shield, a bit tougher than the Predator; was 1200000; 	-- unofficial server: New Year, owner 2026-12-26: back to stock (owner 2026-11-13: 2 M) (stock 2000000*0.60)--200000*2.5,
-	shield_max						= 1200000, -- unofficial server (owner 2026-12-26): 1.2 M hull + 1.2 M shield, a bit tougher than the Predator; was 700000;  -- unofficial server: New Year, owner 2026-12-26: 800000 -> 700000 (owner 2026-12-10, Wraith rebalance): stock 350000*0.60 = 210000;--35000*2.5,
+	hull_health						= 200000, -- unofficial server (owner 2026-12-26, low-online hunt, Eisidisi): 1200000 -> 200000; -- unofficial server (owner 2026-12-26): 1.2 M hull + 1.2 M shield, a bit tougher than the Predator; was 1200000; 	-- unofficial server: New Year, owner 2026-12-26: back to stock (owner 2026-11-13: 2 M) (stock 2000000*0.60)--200000*2.5,
+	shield_max						= 80000, -- unofficial server (owner 2026-12-26, low-online hunt, Eisidisi): 1200000 -> 80000; -- unofficial server (owner 2026-12-26): 1.2 M hull + 1.2 M shield, a bit tougher than the Predator; was 700000;  -- unofficial server: New Year, owner 2026-12-26: 800000 -> 700000 (owner 2026-12-10, Wraith rebalance): stock 350000*0.60 = 210000;--35000*2.5,
 	hull_health_mul					= 0,
 	shield_max_mul					= 0,
 	
@@ -383,14 +383,14 @@ Def.Ship_Leviathan_H =
 	hull_resist_emp					= 180*0.35,
 	hull_resist_thermal				= 180*0.35,
 	
-	shield_regen					= 1500,
-	hull_regen						= 100,
+	shield_regen					= 670, -- unofficial server (owner 2026-12-26, Eisidisi): stock 1500
+	hull_regen						= 67, -- unofficial server (owner 2026-12-26, Eisidisi): stock 100
 	energy_regen					= 6,
 
 	vision_radius					= 500,
 	
-	max_speed 						= 12, 		-- максимальная скорость (в м/с) 
-	acceleration 					= 5.5,		-- базовое ускорение разгона (в м/с/c) 
+	max_speed 						= 20, -- unofficial server (owner 2026-12-26, Eisidisi): stock 12; 		-- максимальная скорость (в м/с) 
+	acceleration 					= 9.2, -- unofficial server (owner 2026-12-26): stock 5.5, same ratio as max_speed;		-- базовое ускорение разгона (в м/с/c) 
 	boost_accel_coef				= 2,		-- множитель увеличения линейного ускорения 
 	boost_rot_coef 					= 0.8,		-- множитель к максимальной скорости поворота во время буста 
 	boost_maxspeed_coef				= 1.2,		-- множитель увеличения максимальной линейной скорости 
@@ -592,11 +592,11 @@ Def.Weapon_AlienGun2_Prec =
 	-- unofficial server (owner 2026-12-11, Eisidisi): the Hunter now fires the Predator's stock gun (all barrels at once,
 	-- Projectile_AlienGun nanobot shot, weak homing, ag sound); item, icon and ship lock unchanged
 	cycle_barrels						= false,	-- unofficial server (2026-12-11): stock true
-	damage_emp							= 3300,	-- unofficial server: New Year, owner 2026-12-26: 3900 -> 3300 (owner 2026-12-11, Eisidisi: numbers follow the gun): stock 4000 (22500 from 2026-11-27, stock again 2026-12-10)
-	fire_rate							= 120,	-- unofficial server (owner 2026-12-11, Eisidisi): stock 20
+	damage_emp							= 23100, -- unofficial server (owner 2026-12-26, low-online hunt): 3300 -> 10000 -> 23100 (Eisidisi) with fire_rate 120 -> 30;	-- unofficial server: New Year, owner 2026-12-26: 3900 -> 3300 (owner 2026-12-11, Eisidisi: numbers follow the gun): stock 4000 (22500 from 2026-11-27, stock again 2026-12-10)
+	fire_rate							= 30, -- unofficial server (owner 2026-12-26, Eisidisi): 120 -> 30;	-- unofficial server (owner 2026-12-11, Eisidisi): stock 20
 	
 	signature_huge_damage_mul			= 1,	-- unofficial server (owner 2026-11-27, kept 2026-12-10): +100 % vs destroyers (like the Huge Killer ammo 0.3)
-	projectile_speed					= 200, -- unofficial server (owner 2026-12-11, Eisidisi: 2000 m/s): stock 350
+	projectile_speed					= 100, -- unofficial server (owner 2026-12-26, Eisidisi): 2000 -> 1000 m/s; -- unofficial server (owner 2026-12-11, Eisidisi: 2000 m/s): stock 350
 	
 	projectile							= "Projectile_AlienGun_Prec",	-- unofficial server (2026-12-11): stock Projectile_AlienGun2_Prec
 	

@@ -685,11 +685,11 @@ function UI.SynergyTransferWnd:UpdateTransferRate()
 
 	local strGold = UI:PriceInfo2Str( goldPriceInfo, self:GetColor( self.layers.TRANSFER_RATE ), false, false, true, nil )
 
-	-- unofficial server (synergy plan B): show the ship synergy taken, 5x the free synergy
+	-- unofficial server (synergy, Spotsfur option 2 2026-12-19): show the ship synergy taken, 10x the free synergy
 	local shipPriceInfo =
 	{
 		priceType	= UI.exPriceTypes.SYNERGY,
-		val			= transferRate * 5,
+		val			= transferRate * 10,
 		bIsBuyPrice	= false,
 	}
 	local strShip = UI:PriceInfo2Str( shipPriceInfo, self:GetColor( self.layers.TRANSFER_RATE ), false, false, true, nil )
@@ -872,7 +872,7 @@ end
 function UI.SynergyTransferWnd:CalcValidTransferVal( transferVal )
 
 	local transferRate	= self:GetTransferRate()	
-	local totalShipsVal	= math.floor( self:GetTotalShipsSynergy() / 5 )	-- unofficial server (synergy plan B): a transfer takes 5x ship synergy
+	local totalShipsVal	= math.floor( self:GetTotalShipsSynergy() / 10 )	-- unofficial server (synergy option 2): a transfer takes 10x ship synergy
 
 	if transferVal > totalShipsVal then
 		transferVal = totalShipsVal

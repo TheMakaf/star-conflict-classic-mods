@@ -32,6 +32,24 @@ function UI.SC_TaxTooltipText()
 	return table.concat( out, "|" )
 end
 
+-- Unofficial server (SC-213): buy orders. An order is a normal advert whose def starts with "?" (Shard patch buy-orders).
+local SC_ORD = {
+	box = { "\208\151\208\176\208\186\208\176\208\183\209\139 \208\189\208\176 \208\191\208\190\208\186\209\131\208\191\208\186\209\131", "Buy orders" },
+	order = { "\208\151\208\176\208\186\208\176\208\183\208\176\209\130\209\140", "Order" },
+	orders = { "\208\151\208\176\208\186\208\176\208\183\209\139", "Orders" },
+	listCaption = { "\208\151\208\176\208\186\208\176\208\183\209\139 \208\189\208\176 \208\191\208\190\208\186\209\131\208\191\208\186\209\131", "Buy orders" },
+	sell = { "\208\159\209\128\208\190\208\180\208\176\209\130\209\140", "Sell" },
+	confirm = { "\208\159\209\128\208\190\208\180\208\176\209\130\209\140 \208\191\209\128\208\181\208\180\208\188\208\181\209\130\209\139 \208\178 \209\141\209\130\208\190\209\130 \208\183\208\176\208\186\208\176\208\183? \208\147\208\161 \208\191\209\128\208\184\208\180\209\131\209\130 \209\129\209\128\208\176\208\183\209\131, \208\183\208\176 \208\178\209\139\209\135\208\181\209\130\208\190\208\188 \208\189\208\176\208\187\208\190\208\179\208\176.", "Sell the items to this order? GS arrive at once, minus the tax." },
+	createCaption = { "\208\151\208\176\208\186\208\176\208\183 \208\189\208\176 \208\191\208\190\208\186\209\131\208\191\208\186\209\131", "Buy order" },
+	pay = { "\208\146\209\139 \208\183\208\176\208\191\208\187\208\176\209\130\208\184\209\130\208\181", "You pay" },
+	note = { "\208\147\208\161 \209\129\208\191\208\184\209\136\209\131\209\130\209\129\209\143 \208\178 \208\188\208\190\208\188\208\181\208\189\209\130 \208\191\209\128\208\190\208\180\208\176\208\182\208\184", "GS are taken when somebody sells" },
+	noGold = { "\208\157\208\181 \209\133\208\178\208\176\209\130\208\176\208\181\209\130 \208\147\208\161 \208\189\208\176 \209\130\208\176\208\186\208\190\208\185 \208\183\208\176\208\186\208\176\208\183.", "Not enough GS for this order." },
+	cap = { "\208\161\209\130\208\190\208\187\209\140\208\186\208\190 \208\189\208\181 \208\191\208\190\208\188\208\181\209\129\209\130\208\184\209\130\209\129\209\143 \208\189\208\176 \209\129\208\186\208\187\208\176\208\180.", "Your storage has no room for that many." },
+	tip = { "\208\146\208\176\209\136 \208\183\208\176\208\186\208\176\208\183 \208\189\208\176 \208\191\208\190\208\186\209\131\208\191\208\186\209\131. \208\149\209\129\208\187\208\184 \208\178 \208\188\208\190\208\188\208\181\208\189\209\130 \208\191\209\128\208\190\208\180\208\176\208\182\208\184 \209\131 \208\178\208\176\209\129 \208\189\208\181 \209\133\208\178\208\176\209\130\208\184\209\130 \208\147\208\161 \208\184\208\187\208\184 \208\188\208\181\209\129\209\130\208\176 \208\189\208\176 \209\129\208\186\208\187\208\176\208\180\208\181, \208\183\208\176\208\186\208\176\208\183 \209\129\208\189\208\184\208\188\208\176\208\181\209\130\209\129\209\143.", "Your buy order. If you have no GS or no storage room when somebody sells, the order is removed." },
+}
+local function OrdT( key ) return SC_ORD[ key ][ UI:GetLanguage() == "RUSSIAN" and 1 or 2 ] end
+local function OrdDef( def ) if string.sub( def, 1, 1 ) == "?" then return string.sub( def, 2 ), true end return def, false end
+
 -- -------------------------------------------------------------------
 -- UI.TradingWnd
 -- -------------------------------------------------------------------
@@ -194,6 +212,7 @@ UI.TradingWnd.def =
 		"UI.Trading_MyAdvertsListWnd",
 		"UI.Trading_MyAdvertDDIco",
 		"UI.Trading_InventoryItemsFilterCheckBox",
+		"UI.Trading_OrdersCheckBox",
 		"UI.Trading_NameFilterEditWnd",
 		"UI.Trading_InfoTooltipAreaWnd",
 	}
@@ -254,6 +273,14 @@ function UI.TradingWnd:Setup( mode, mainWndName, chosenItems )
 	self.mode			= mode
 	self.mainWndName	= mainWndName
 	self.chosenItems	= chosenItems or {}
+	self.ordersCheckBox:Check( false )
+	if mode == self.modes.MAIL then
+		self.ordersCheckBox:UnlinkFromParent()
+	elseif not self.ordersCheckBox:IsChildOf( self ) then
+		self:AddChild( self.ordersCheckBox )
+		self.ordersCheckBox:SetPos( 5, 195 )
+	end
+	if self.ordersCheckBox:IsChildOf( self ) then self:MoveChildToLastPosition( self.ordersCheckBox ) end
 
 	if self:IsOnScreen() then
 
@@ -267,6 +294,14 @@ function UI.TradingWnd:Setup( mode, mainWndName, chosenItems )
 	self:PlaceOnScreen()
 	
 	self.bInited = true
+
+end
+
+
+--
+function UI.TradingWnd:SC_IsOrders()
+
+	return self.mode ~= self.modes.MAIL and self.ordersCheckBox ~= nil and self.ordersCheckBox:IsChecked()
 
 end
 
@@ -783,6 +818,11 @@ function UI.TradingWnd:CreateControls()
 	UI:AddChildAndLink( self, self.inventoryItemsFilterCheckBox, mainEffect, self.effectInfo.main.inventoryItemsFilterCheckBoxLocator, UI.EffectAnimParams.POS )
 	UI:AddChildAndLink( self, self.nameFilterEditWnd, mainEffect, self.effectInfo.main.nameFilterEditWndLocator, UI.EffectAnimParams.POS )
 	
+	self.ordersCheckBox = UI.Trading_OrdersCheckBox
+	self:AddChild( self.ordersCheckBox )
+	self.ordersCheckBox:SetPos( 5, 195 )
+
+	self:MoveChildToLastPosition( self.ordersCheckBox )	-- above the categories list, which would take the clicks
 	self:MoveChildToLastPosition( self.infoTooltipAreaWnd )
 
 end
@@ -1028,7 +1068,8 @@ function UI.TradingWnd:UpdateItems( bRestoreSel )
 				defName			= defName,
 				count			= items[ defName ],
 				tradingMode		= self.mode,
-				advertHeader	= self.advertHeadersByDef[ defName ],
+				advertHeader	= self.advertHeadersByDef[ ( self:SC_IsOrders() and "?" or "" ) .. defName ],
+				bOrders			= self:SC_IsOrders(),
 			}
 			
 			data.myAdverts = UI:GetMyAdvertsByDef( defName )
@@ -1067,6 +1108,8 @@ function UI.TradingWnd:GetItems( selMainCategory, selSubCategory )
 	local bInventoryItemsFilter = self.inventoryItemsFilterCheckBox:IsChecked()
 	local nameFilter			= _G.Utf8CaseFold_Transform( self.nameFilterEditWnd:GetEditText() )
 
+	local bOrders = self:SC_IsOrders()	-- SC-213: orders are for resources and blueprints, the whole list is shown
+
 	local items = {}
 
 	for idx, shopItem in pairs( UI.serverData.shop ) do
@@ -1081,7 +1124,7 @@ function UI.TradingWnd:GetItems( selMainCategory, selSubCategory )
 		end
 
 		if bFit then
-			if not UI:IsDefResource( defName ) and not UI:IsDefBlueprint( defName ) and not UI:IsDefModule( defName ) then
+			if not UI:IsDefResource( defName ) and not UI:IsDefBlueprint( defName ) and ( bOrders or not UI:IsDefModule( defName ) ) then
     			bFit = false
 			end
 		end
@@ -1147,7 +1190,7 @@ function UI.TradingWnd:GetItems( selMainCategory, selSubCategory )
 					bFit = false
 				end
 			else
-				if count == 0 and not self.advertHeadersByDef[ defName ] then
+				if count == 0 and not bOrders and not self.advertHeadersByDef[ defName ] then
 					bFit = false
 				end
 			end
@@ -1429,7 +1472,7 @@ function UI.TradingWnd:F_OnMouseLButtonDown( mouseX, mouseY, wndThatReceivedInpu
 				end
 				
 				if bCanAdvert then
-					self:LaunchCreateAdvertWnd( data.defName, iid )
+					self:LaunchCreateAdvertWnd( data.defName, iid, data.bOrders )
 				end
 	
 			else
@@ -1446,7 +1489,7 @@ function UI.TradingWnd:F_OnMouseLButtonDown( mouseX, mouseY, wndThatReceivedInpu
 			if itemSlotWnd then
 	
 				local data = itemSlotWnd:GetRecordData()
-				self:LaunchAdvertsWnd( data.defName ) 
+				self:LaunchAdvertsWnd( data.defName, data.bOrders ) 
 	
 			else
 				sys.log( "UI.TradingWnd:F_OnMouseLButtonDown()[ERROR]: cannot find parent item slot for adverts btn" )
@@ -1466,6 +1509,11 @@ function UI.TradingWnd:F_OnMouseLButtonDown( mouseX, mouseY, wndThatReceivedInpu
 			end
 
 		end
+
+	elseif wnd == self.ordersCheckBox then
+
+		self.ordersCheckBox:Check( not self.ordersCheckBox:IsChecked() )
+		self:UpdateItems()
 
 	elseif wnd == self.inventoryItemsFilterCheckBox then
 
@@ -1895,9 +1943,9 @@ end
 
 
 --
-function UI.TradingWnd:LaunchCreateAdvertWnd( defName, iid )
+function UI.TradingWnd:LaunchCreateAdvertWnd( defName, iid, bOrder )
 
-	self.createAdvertWnd:Setup( defName, iid )
+	self.createAdvertWnd:Setup( defName, iid, bOrder )
 	self.createAdvertWnd:Show()
 
 	UI:PlayGlobalSound( self.sounds.advertsWndShow )
@@ -1906,9 +1954,9 @@ end
 
 
 --
-function UI.TradingWnd:LaunchAdvertsWnd( defName )
+function UI.TradingWnd:LaunchAdvertsWnd( defName, bOrders )
 
-	UI.Trading_AdvertsWnd:Setup( defName, self:GetName())
+	UI.Trading_AdvertsWnd:Setup( defName, self:GetName(), bOrders )
 	UI.Trading_AdvertsWnd:Show()
 
 	UI:PlayGlobalSound( self.sounds.advertsWndShow )
@@ -2327,7 +2375,7 @@ function UI.TradingWnd:F_OnMouseRButtonDown( mouseX, mouseY, wndThatReceivedInpu
 				cancelMenuData.text		= UI:GetStringByName( "popUpMenu_trading_myAdvertCancel" )
 				cancelMenuData.myAdvert	= myAdvert
 				
-				UI.PopUpMenuWnd:Setup( self:GetUiHandle(), UI.popUpMenuTypes.ITEM, UI:GetEntityLocalizedNameByDef( myAdvert.def, true, false, true ) )
+				UI.PopUpMenuWnd:Setup( self:GetUiHandle(), UI.popUpMenuTypes.ITEM, UI:GetEntityLocalizedNameByDef( ( OrdDef( myAdvert.def ) ), true, false, true ) )
 				UI.PopUpMenuWnd:AddRecord( cancelMenuData )
 				
 			end
@@ -2877,11 +2925,11 @@ function UI.Trading_ItemSlotWnd:UpdateMyAdvertBtn( data )
 
 	if data.tradingMode ~= UI.TradingWnd.modes.MAIL then
 
-		if data.count > 0 and UI:GetTableLength( UI.serverData.myAdverts ) < UI:GetTradingMaxAdverts() then	-- myAdverts - не регулярный массив, т.к. начинается с 0, поэтому для определения длины нельзя использовать оператор #
+		if ( data.count > 0 or data.bOrders ) and UI:GetTableLength( UI.serverData.myAdverts ) < UI:GetTradingMaxAdverts() then	-- myAdverts - не регулярный массив, т.к. начинается с 0, поэтому для определения длины нельзя использовать оператор #
 
 			self:AddChild( self.myAdvertBtn )			
 
-			local text = UI:GetStringByName( "tradingItems_createAdvertBtn" )
+			local text = data.bOrders and OrdT( "order" ) or UI:GetStringByName( "tradingItems_createAdvertBtn" )
 			self.myAdvertBtn:SetBtnText( text )
 
 		end
@@ -2901,7 +2949,7 @@ function UI.Trading_ItemSlotWnd:UpdateAdvertsBtn( data )
 
 		local numAdverts = data.advertHeader and data.advertHeader.count or 0
 
-		local str = string.format( "%s: %s", UI:GetStringByName( "tradingItems_advertsBtn" ), UI:Num2StrSeparatedBy3( numAdverts ) ) 
+		local str = string.format( "%s: %s", data.bOrders and OrdT( "orders" ) or UI:GetStringByName( "tradingItems_advertsBtn" ), UI:Num2StrSeparatedBy3( numAdverts ) ) 
 		self.advertsBtn:SetBtnText( str )
 
 		local bEnable = numAdverts > 0
@@ -2919,7 +2967,7 @@ function UI.Trading_ItemSlotWnd:UpdateAdvertsBestPrice( data )
 
 	local bNeedPrice = false
 
-	if data.tradingMode ~= UI.TradingWnd.modes.MAIL then
+	if data.tradingMode ~= UI.TradingWnd.modes.MAIL and not data.bOrders then	-- the header holds the lowest price, useless for orders
 
 		local numAdverts = data.advertHeader and data.advertHeader.count or 0
 		if numAdverts > 0 then
@@ -3111,6 +3159,76 @@ UI.Trading_InventoryItemsFilterCheckBox.def =
    			formatInfoSz	= { 1, 1 },
    			font			= { fontName = "Small" },
 			text			= UI:GetStringByName( "tradingItems_inventoryItemsFilter" ),
+		},
+	}
+}
+
+UI.Trading_OrdersCheckBox = {}
+
+-- -----------------------------------
+-- window definition
+-- -----------------------------------
+
+--
+UI.Trading_OrdersCheckBox.layers =
+{
+	MAIN_EFFECT	= 0,
+	DEBUG		= 1,
+	TEXT		= 2,
+}
+
+--
+UI.Trading_OrdersCheckBox.def =
+{
+	className	= "ButtonWnd",
+	prototype	= "EffectCheckBoxWnd",
+
+	props =
+	{
+		name		= "Trading_OrdersCheckBox",
+		selectSound	= UI.sounds.btnMouseOver,
+		clickSound	= UI.sounds.checkBox,
+	},
+
+	layers =
+	{
+		numLayers = UI:GetTableLength( UI.Trading_OrdersCheckBox.layers ),
+
+		-- MAIN_EFFECT
+		{
+			layerType	= UI.LAYER_EFFECT,
+			layerStyle	= UI.WLS_RESIZABLE,
+			main		= true,
+
+			effects =
+			{{
+				defName 			= "trading_inventoryItemsFilterCheckBox",
+				defaultAnimation	= "idle",
+
+				links =
+				{
+					{
+						objName		= "self",	
+						animParams	= UI.EffectAnimParams.SIZE,
+					},
+
+					{
+						objName		= "value",
+						layer		= "UI.Trading_OrdersCheckBox.layers.TEXT",
+						animParams	= UI.EffectAnimParams.ALL,
+					},
+				}
+			}}
+		},
+
+		-- TEXT
+		{
+			id				= UI.Trading_OrdersCheckBox.layers.TEXT,
+			layerType		= UI.LAYER_TEXT,
+   			formatFlags		= FONT.TF_SINGLELINE,
+   			formatInfoSz	= { 1, 1 },
+   			font			= { fontName = "Small" },
+			text			= OrdT( "box" ),
 		},
 	}
 }
@@ -3599,7 +3717,7 @@ function UI.Trading_MyAdvertSlotWnd:UpdateIco( data )
 	
 		else
 		
-			local defName = data.myAdvert.def
+			local defName, bOrder = OrdDef( data.myAdvert.def )
 			local bEnchanted = data.myAdvert.iid ~= UI.INVALID_U64_ID and UI:IsInventoryItemEnchantedById( data.myAdvert.iid )
 	
 			-- иконка
@@ -3617,7 +3735,14 @@ function UI.Trading_MyAdvertSlotWnd:UpdateIco( data )
 			
 			local tooltipData = nil
 						
-			if UI:IsDefModule( defName ) then
+			if bOrder then
+
+				tooltipData = {}
+				tooltipData.tooltipType	= UI.tooltipTypes.TEXT_LARGE
+				tooltipData.caption		= string.format( "%s: %s x%d", OrdT( "createCaption" ), UI:GetEntityLocalizedNameByDef( defName, false ), count )
+				tooltipData.text		= OrdT( "tip" )
+
+			elseif UI:IsDefModule( defName ) then
 			
 				tooltipData = {}
 				tooltipData.tooltipType 		= UI.tooltipTypes.MODULE
@@ -3910,7 +4035,7 @@ function UI.Trading_MyAdvertDDIco:FullUpdate()
 	
 	-- иконка
 
-	self.itemIcoWnd:SetupForItem( self.myAdvert.def, bEnchanted )
+	self.itemIcoWnd:SetupForItem( ( OrdDef( self.myAdvert.def ) ), bEnchanted )
 	
 	-- количество
 	
@@ -4093,7 +4218,7 @@ UI.Trading_AdvertsWnd.def =
 -- ----------------------------
 
 --
-function UI.Trading_AdvertsWnd:Setup( defName, mainWndName )
+function UI.Trading_AdvertsWnd:Setup( defName, mainWndName, bOrders )
 
 	self:Reset()
 	
@@ -4115,6 +4240,8 @@ function UI.Trading_AdvertsWnd:Setup( defName, mainWndName )
 
 	self.defName		= defName
 	self.mainWndName	= mainWndName	
+	self.bOrders		= bOrders == true
+	self:SetText( self.bOrders and OrdT( "listCaption" ) or UI:GetStringByName( "tradingItems_adverts_caption" ), self.layers.CAPTION )
 
 	if self:IsOnScreen() then
 
@@ -4141,9 +4268,17 @@ function UI.Trading_AdvertsWnd:MasterServer_OnAdvertGetData( data )
 
 		if self:IsAdvertsDataValid( data ) then
 
-			if data.def == self.defName then
+			if data.def == ( self.bOrders and "?" or "" ) .. self.defName then
 
 				self.adverts = data.adverts
+
+				if self.bOrders then	-- the best price for the seller first
+					local list = {}
+					for idx, advert in pairs( data.adverts ) do table.insert( list, advert ) end
+					table.sort( list, function( a, b ) return a.goldPrice / ( a.amount or 1 ) > b.goldPrice / ( b.amount or 1 ) end )
+					self.adverts = list
+				end
+
     			self:UpdateAdvertsList()
 
 			end
@@ -4290,6 +4425,10 @@ function UI.Trading_AdvertsWnd:MasterServer_OnBuyProductFromAdvert( result, requ
 	
 		if requestId == self.buyFromAdvertRequestId then
 			UI:ShowMessageOnBuyFromAdvertError( result )
+			if self.bOrders and self:IsOnScreen() then	-- the order may be gone (its author has no GS)
+				self.lastReloadTime = -1
+				self:TryRequestAdverts()
+			end
 		end
 	
 	end
@@ -4661,7 +4800,7 @@ function UI.Trading_AdvertsWnd:DoRequestAdverts()
 		sys.log( "UI.Trading_AdvertsWnd:DoRequestAdverts()[ERROR: still waiting for another request" )
 	end
 
-	self.advertGetRequestId = _G.MasterServer_AdvertGet( self.defName )
+	self.advertGetRequestId = _G.MasterServer_AdvertGet( ( self.bOrders and "?" or "" ) .. self.defName )
 	self:UpdateWaitingEffect()
 
 	if self.advertGetRequestId ~= 0 then
@@ -4807,7 +4946,7 @@ function UI.Trading_AdvertsWnd:TryBuyFromAdvert( advert )
 	end
 
 	self.advertToBuy = advert
-	self.hMsgBuyConfirm = UI:MessageBox( UI:GetStringByName( "msgCapt_actionConfirm" ), UI:GetStringByName( "tradingItems_adverts_buyConfirmMsg" ), UI.MBS_YES_NO )
+	self.hMsgBuyConfirm = UI:MessageBox( UI:GetStringByName( "msgCapt_actionConfirm" ), self.bOrders and OrdT( "confirm" ) or UI:GetStringByName( "tradingItems_adverts_buyConfirmMsg" ), UI.MBS_YES_NO )
 
 end
 
@@ -5373,6 +5512,7 @@ function UI.Trading_Adverts_AdvertSlotWnd:UpdateBuyBtn( data )
 
 	if bNeedBtn then
 		self:AddChild( self.buyBtn )
+		self.buyBtn:SetBtnText( UI.Trading_AdvertsWnd.bOrders and OrdT( "sell" ) or UI:GetStringByName( "shop_buy" ) )
 	else
 		self.buyBtn:UnlinkFromParent()
 	end
@@ -5676,12 +5816,15 @@ UI.Trading_CreateAdvertWnd.def =
 -- ----------------------------
 
 --
-function UI.Trading_CreateAdvertWnd:Setup( defName, iid )
+function UI.Trading_CreateAdvertWnd:Setup( defName, iid, bOrder )
 
 	self:Reset()
 
 	self.defName	= defName
 	self.iid		= iid
+	self.bOrder		= bOrder == true
+	self:SetText( self.bOrder and OrdT( "createCaption" ) or UI:GetStringByName( "tradingItems_createAdvert_caption" ), self.layers.CAPTION )
+	self.createBtn:SetBtnText( self.bOrder and OrdT( "order" ) or UI:GetStringByName( "trading_createAdvert_createBtn" ) )
 
 	if self:IsOnScreen() then
 		self:FullUpdate()
@@ -6113,6 +6256,11 @@ end
 
 --
 function UI.Trading_CreateAdvertWnd:UpdateTradingTax()
+
+	if self.bOrder then
+		self.tradingTaxMetaText:SetText( OrdT( "note" ), true )
+		return
+	end
 	
 	local tradeMoney = _G.MasterServer_GetTradeMoney()	-- возвращает u64
 	local desiredPrice = self:GetDesiredPrice()
@@ -6133,6 +6281,12 @@ end
 
 --
 function UI.Trading_CreateAdvertWnd:UpdateFinalPrice()
+
+	if self.bOrder then
+		local info = { priceType = _G.GameStore.CreditsType.CT_GOLD, val = self:GetDesiredPrice(), bIsBuyPrice = false }
+		self.finalPriceMetaText:SetText( string.format( "%s: %s", OrdT( "pay" ), UI:PriceInfo2Str( info, self:GetColor( self.layers.FINAL_PRICE ), nil, nil, true, nil ) ), true )
+		return
+	end
 
 	local tradeMoney = _G.MasterServer_GetTradeMoney()	-- возвращает u64
 	local desiredPrice = self:GetDesiredPrice()
@@ -6239,6 +6393,20 @@ function UI.Trading_CreateAdvertWnd:UpdateCreateBtnState()
 		
 	end
 	
+	if bEnable and self.bOrder then
+
+		local maxCount = UI:GetPlayerResourceMaxCount( self.defName )
+
+		if desiredPrice > UI:GetPlayerGold() then
+			bEnable		= false
+			tooltipText	= OrdT( "noGold" )
+		elseif maxCount ~= -1 and UI:GetPlayerResourceCount( self.defName ) + tradeCount > maxCount then
+			bEnable		= false
+			tooltipText	= OrdT( "cap" )
+		end
+
+	end
+
 	self.createBtn:SetGray( not bEnable )
 	
 	local tooltipData = nil
@@ -6453,7 +6621,7 @@ function UI.Trading_CreateAdvertWnd:CreateAdvert()
 	end
 	
 	if UI:IsDefResource( self.defName ) or UI:IsDefBlueprint( self.defName ) then
-		self.advertCreateRequestId	= _G.MasterServer_AdvertCreate( _G.MasterServer.AdvertType.AT_RESOURCE, self:GetDesiredPrice(), self.defName, self:GetTradeCount() )
+		self.advertCreateRequestId	= _G.MasterServer_AdvertCreate( _G.MasterServer.AdvertType.AT_RESOURCE, self:GetDesiredPrice(), ( self.bOrder and "?" or "" ) .. self.defName, self:GetTradeCount() )
 		
 	elseif UI:IsDefModule( self.defName ) then
 		self.advertCreateRequestId	= _G.MasterServer_AdvertCreate( _G.MasterServer.AdvertType.AT_ITEM, self:GetDesiredPrice(), self.iid )

@@ -1,0 +1,18 @@
+{
+  "ru": "Кошкодевочки в ангаре",
+  "en": "Catgirls in the hangar",
+  "about_ru": "Женские персонажи в ангаре становятся кошкодевочками. В обычных ангарах две стоят у каждого корабля.",
+  "about_en": "The women in the hangar become catgirls. In the regular hangars two of them stand at every ship.",
+  "replace": [
+    {
+      "file": "data/gamedata/def/objects/misc.lua",
+      "find": "\"mapskit/mainmenu/models/woman/woman\"",
+      "with": "\"mapskit/mainmenu/models/hangar_crew/hangar_crew\""
+    },
+    {
+      "file": "data/gamedata/def/objects/misc.lua",
+      "find": "\"mapskit/mainmenu/models/woman_ny/woman_ny\"",
+      "with": "\"mapskit/mainmenu/models/hangar_crew/hangar_crew\""
+    }
+  ]
+}

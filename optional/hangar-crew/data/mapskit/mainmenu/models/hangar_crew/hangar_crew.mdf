@@ -1,0 +1,7 @@
+material dyn_object
+{
+	DiffuseSampler "mapskit\mainmenu\models\hangar_crew\hangar_crew_d"
+	AmbOcclSampler "mapskit\mainmenu\models\hangar_crew\hangar_crew_msk"
+	UserParam0_Float4 ( 1.000000 1.000000 1.000000 )
+	InfluenceBones 7
+}
