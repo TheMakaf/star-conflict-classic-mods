@@ -278,9 +278,9 @@ function UI.TradingWnd:Setup( mode, mainWndName, chosenItems )
 		self.ordersCheckBox:UnlinkFromParent()
 	elseif not self.ordersCheckBox:IsChildOf( self ) then
 		self:AddChild( self.ordersCheckBox )
-		self.ordersCheckBox:SetPos( 5, 195 )
 	end
 	if self.ordersCheckBox:IsChildOf( self ) then self:MoveChildToLastPosition( self.ordersCheckBox ) end
+	self:SC_PlaceOrdersBox()
 
 	if self:IsOnScreen() then
 
@@ -294,6 +294,17 @@ function UI.TradingWnd:Setup( mode, mainWndName, chosenItems )
 	self:PlaceOnScreen()
 	
 	self.bInited = true
+
+end
+
+
+-- The box stands between the longest categories list (combat modules opened, 16 rows) and the "deals in 7 days" text.
+-- Shares of the window size, so it is right at any interface scale.
+function UI.TradingWnd:SC_PlaceOrdersBox()
+
+	if not self.ordersCheckBox:IsChildOf( self ) then return end
+
+	self.ordersCheckBox:SetPos( math.floor( self:GetWidth() * 0.016 ), math.floor( self:GetHeight() * 0.852 ) )
 
 end
 
@@ -780,6 +791,7 @@ end
 function UI.TradingWnd:UpdateMetaTextPos()
 
 	self.infoMetaText:UpdateScreenOrgFromLayer( self, self.layers.INFO )
+	if self.ordersCheckBox then self:SC_PlaceOrdersBox() end	-- also after a resize
 
 end
 
@@ -820,7 +832,7 @@ function UI.TradingWnd:CreateControls()
 	
 	self.ordersCheckBox = UI.Trading_OrdersCheckBox
 	self:AddChild( self.ordersCheckBox )
-	self.ordersCheckBox:SetPos( 5, 195 )
+	self:SC_PlaceOrdersBox()
 
 	self:MoveChildToLastPosition( self.ordersCheckBox )	-- above the categories list, which would take the clicks
 	self:MoveChildToLastPosition( self.infoTooltipAreaWnd )
@@ -1029,6 +1041,8 @@ function UI.TradingWnd:UpdateItems( bRestoreSel )
 	if bRestoreSel == nil then
 		bRestoreSel = false
 	end
+
+	self:SC_PlaceOrdersBox()
 
 	local scrollPos = self.itemsList:GetScrollPos()
 
