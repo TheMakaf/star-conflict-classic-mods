@@ -1143,6 +1143,13 @@ function UI.TradingWnd:GetItems( selMainCategory, selSubCategory )
 			end
 		end
 
+		-- blueprints sold for iridium are not offered in orders, unless somebody already ordered one
+		if bFit and bOrders and UI:IsDefBlueprint( defName ) and not self.advertHeadersByDef[ "?" .. defName ] then
+			if not UI:CantItemBeBought( shopItem ) and ( UI:GetShopTokenPrice( shopItem ) or 0 ) > 0 then
+				bFit = false
+			end
+		end
+
 		if bFit then
 
 			local itemMainCategory, itemSubCategory = UI:GetItemShopCategory( defName )
